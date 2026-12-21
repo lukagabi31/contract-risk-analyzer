@@ -77,6 +77,9 @@ _MODAL = re.compile(
     re.I,
 )
 YOU = "you"
+_OBJECT_BEFORE = re.compile(
+    r"\b(?:from|to|with|against|of|for|on|upon|towards?|between|than|under)\s+(?:the\s+)?$", re.I
+)
 
 
 def detect_parties(text: str) -> list[str]:
@@ -147,7 +150,10 @@ def actor(sentence: str, parties: list[str], anchor: int | None = None) -> str |
     if passive:
         return canonical(passive.group(1), parties)
     if before:
-        return canonical(before[-1].group(1), parties)
+        # A party named right after a preposition is an object ("buy exclusively from Supplier and shall not
+        # sell ..."), not the subject of the verb at the anchor.
+        subjects = [m for m in before if not _OBJECT_BEFORE.search(head[: m.start()])]
+        return canonical((subjects or before)[-1].group(1), parties)
     if MUTUAL.search(tail[:60]):
         return "mutual"
     after = pattern.search(tail)

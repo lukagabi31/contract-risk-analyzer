@@ -249,7 +249,7 @@ def _forum(sentence: str, clause: str) -> tuple[str | None, dict]:
 
 def _waiver(sentence: str, clause: str) -> tuple[str | None, dict]:
     days = extract.longest_days(sentence)
-    if re.search(r"\bbrought\b|no claim may", sentence, I):
+    if re.search(r"\b(?:brought|commenced|filed)\b[^.;]{0,30}\bwithin\b|no (?:claim|action) may", sentence, I):
         if days is None or days > 365:
             return None, {}
         return "high" if days <= 180 else "medium", {"days": days}
@@ -541,7 +541,7 @@ RULES: tuple[Rule, ...] = (
             T(r"\bmay\s+(?:freely\s+)?(?:\w+\s+){0,4}?(?P<a>assign|transfer)\b"),
         ),
         requires=rx(
-            r"without (?:the )?(?:\w+ )?(?:prior )?(?:written )?(?:consent|notice|approval)|to any (?:third party|affiliate|successor|person|entity)|"
+            r"without (?:the )?(?:[\w']+ )?(?:prior )?(?:written )?(?:consent|notice|approval)|to any (?:third party|affiliate|successor|person|entity)|"
             r"to another|to the (?:buyer|purchaser|new owner)|any third party"
         ),
         excludes=rx(r"may not (?:assign|transfer)|personal (?:data|information)|\bdata\b"),
