@@ -1,0 +1,39 @@
+SOFTWARE SUBSCRIPTION AGREEMENT
+
+This Software Subscription Agreement (the "Agreement") is entered into as of 1 March 2026 (the "Effective Date") between Nimbus Desk Ltd, a fictional company (the "Provider"), and the customer named in the Order Form (the "Customer").
+
+1. DEFINITIONS
+1.1 "Services" means the Nimbus Desk help-desk software provided online by the Provider.
+1.2 "Customer Data" means all data, content and messages that the Customer or its users upload to the Services.
+
+2. SUBSCRIPTION AND FEES
+2.1 The Provider grants the Customer a non-exclusive right to use the Services during the Term.
+2.2 The Customer shall pay the Fees stated in the Order Form annually in advance. All Fees are non-cancellable and non-refundable.
+2.3 Overdue amounts shall bear interest at 3% per month until paid in full.
+2.4 The Provider reserves the right to increase the Fees at any time by posting a new price list on its website.
+
+3. TERM AND RENEWAL
+3.1 The Initial Term is twelve (12) months from the Effective Date.
+3.2 This Agreement shall automatically renew for successive twelve (12) month periods unless the Customer gives written notice of non-renewal at least ninety (90) days before the end of the then-current term.
+3.3 If the Customer terminates this Agreement before the end of the Initial Term, all Fees for the remainder of the Initial Term shall become immediately due and payable.
+
+4. CHANGES AND TERMINATION
+4.1 The Provider may modify these terms from time to time at its sole discretion. The Customer's continued use of the Services constitutes acceptance of the modified terms.
+4.2 The Provider may suspend or terminate the Services at any time, for any reason, without liability to the Customer.
+
+5. CUSTOMER DATA
+5.1 The Customer grants the Provider a perpetual, irrevocable, worldwide licence to use Customer Data to train and improve its machine learning models and for any other business purpose.
+5.2 The Provider will keep Customer Data secure using industry-standard measures.
+
+6. WARRANTIES AND LIABILITY
+6.1 The Services are provided "as is" and "as available", and the Provider disclaims all warranties, express or implied.
+6.2 In no event shall the Provider's aggregate liability exceed the Fees paid by the Customer in the one (1) month preceding the claim.
+6.3 The Customer shall indemnify, defend and hold harmless the Provider from and against any and all claims, losses and expenses arising out of the Customer's use of the Services.
+
+7. DISPUTES
+7.1 This Agreement is governed by the laws of the State of Delaware.
+7.2 Any dispute shall be finally resolved by binding arbitration in Wilmington, Delaware. The Customer waives any right to participate in a class action.
+
+8. GENERAL
+8.1 The Provider may assign this Agreement to any third party without the Customer's consent.
+8.2 Notices shall be sent by email to the addresses in the Order Form.

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contract-risk-analyzer"
+version = "0.1.0"
+description = "Finds risky clauses in a contract (PDF or text), rates them from your side of the deal and explains them in plain English or Georgian. Not legal advice."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Luka Gabidzashvili" }]
+dependencies = ["pypdf>=4.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+cra = "cra.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# Rule patterns and the English/Georgian explanation tables are data; long lines keep each entry readable.
+"src/cra/rules.py" = ["E501"]
+"src/cra/explain.py" = ["E501"]
+"src/cra/report.py" = ["E501"]
+"src/cra/web.py" = ["E501"]

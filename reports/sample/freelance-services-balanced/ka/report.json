@@ -1,0 +1,19 @@
+{
+  "title": "FREELANCE SERVICES AGREEMENT (BALANCED VERSION)",
+  "source": "freelance-services-balanced.pdf",
+  "pages": 1,
+  "clauses": 17,
+  "parties": [
+    "Client",
+    "Contractor"
+  ],
+  "party": "Contractor",
+  "engine": "rules",
+  "risk_index": 0,
+  "grade": "low",
+  "findings": [],
+  "favourable": [],
+  "gaps": [],
+  "disclaimer": "Automated review, not legal advice.",
+  "language": "ka"
+}

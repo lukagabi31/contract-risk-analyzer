@@ -1,0 +1,253 @@
+{
+  "title": "SOFTWARE SUBSCRIPTION AGREEMENT",
+  "source": "saas-subscription.pdf",
+  "pages": 2,
+  "clauses": 21,
+  "parties": [
+    "Provider",
+    "Customer"
+  ],
+  "party": "Customer",
+  "engine": "rules",
+  "risk_index": 98,
+  "grade": "very high",
+  "findings": [
+    {
+      "risk": "unilateral_change",
+      "severity": "high",
+      "clause_id": "c7",
+      "clause_label": "2.4 Subscription And Fees",
+      "evidence": "The Provider reserves the right to increase the Fees at any time by posting a new price list on its website.",
+      "page": 1,
+      "actor": "Provider",
+      "params": {},
+      "explanation": "მომწოდებელს შეუძლია პირობები, ფასები ან მომსახურება ცალმხრივად შეცვალოს ნებისმიერ დროს. თქვენ შეიძლება ისეთი პირობები დაგევალოთ, რაზეც არ დათანხმებულხართ.",
+      "ask": "მოითხოვეთ, რომ ცვლილებას თქვენი წერილობითი თანხმობა სჭირდებოდეს, ან მინიმუმ 30 დღით ადრე შეტყობინება და უფასოდ გასვლის უფლება.",
+      "source": "rules",
+      "title": "მეორე მხარეს შეუძლია პირობების ცალმხრივად შეცვლა"
+    },
+    {
+      "risk": "unilateral_change",
+      "severity": "high",
+      "clause_id": "c11",
+      "clause_label": "4.1 Changes And Termination",
+      "evidence": "The Provider may modify these terms from time to time at its sole discretion.",
+      "page": 1,
+      "actor": "Provider",
+      "params": {},
+      "explanation": "მომწოდებელს შეუძლია პირობები, ფასები ან მომსახურება ცალმხრივად შეცვალოს ნებისმიერ დროს. თქვენ შეიძლება ისეთი პირობები დაგევალოთ, რაზეც არ დათანხმებულხართ.",
+      "ask": "მოითხოვეთ, რომ ცვლილებას თქვენი წერილობითი თანხმობა სჭირდებოდეს, ან მინიმუმ 30 დღით ადრე შეტყობინება და უფასოდ გასვლის უფლება.",
+      "source": "rules",
+      "title": "მეორე მხარეს შეუძლია პირობების ცალმხრივად შეცვლა"
+    },
+    {
+      "risk": "termination_convenience",
+      "severity": "high",
+      "clause_id": "c12",
+      "clause_label": "4.2 Changes And Termination",
+      "evidence": "The Provider may suspend or terminate the Services at any time, for any reason, without liability to the Customer.",
+      "page": 1,
+      "actor": "Provider",
+      "params": {},
+      "explanation": "მომწოდებელს შეუძლია ხელშეკრულება ყოველგვარი მიზეზის გარეშე შეწყვიტოს გაფრთხილების გარეშე. შეიძლება მოულოდნელად დაკარგოთ მომსახურება, საცხოვრებელი ან შემოსავალი.",
+      "ask": "მოითხოვეთ იგივე უფლება ორივე მხარისთვის, მინიმუმ 30 დღიანი შეტყობინება და შესრულებული სამუშაოს ანაზღაურება ან წინასწარ გადახდილის დაბრუნება.",
+      "source": "rules",
+      "title": "მეორე მხარეს შეუძლია ხელშეკრულების მიზეზის გარეშე შეწყვეტა"
+    },
+    {
+      "risk": "auto_renewal",
+      "severity": "high",
+      "clause_id": "c9",
+      "clause_label": "3.2 Term And Renewal",
+      "evidence": "This Agreement shall automatically renew for successive twelve (12) month periods unless the Customer gives written notice of non-renewal at least ninety (90) days before the end of the then-current term.",
+      "page": 1,
+      "actor": "Customer",
+      "params": {
+        "notice_days": 90.0,
+        "term_days": 360.0
+      },
+      "explanation": "ხელშეკრულება თავისით გრძელდება კიდევ 12 თვეით, თუ ვადის ბოლომდე მინიმუმ 3 თვეით ადრე არ გააუქმებთ. ვადის გაცდენის შემთხვევაში კიდევ ერთი პერიოდით ხართ ვალდებული.",
+      "ask": "გაუქმების ბოლო ვადა ახლავე ჩაწერეთ კალენდარში. მოითხოვეთ მოკლე შეტყობინების ვადა (30 დღე ან ნაკლები) და შეხსენება ყოველ გაგრძელებამდე.",
+      "source": "rules",
+      "title": "ავტომატური გაგრძელება"
+    },
+    {
+      "risk": "lock_in",
+      "severity": "high",
+      "clause_id": "c5",
+      "clause_label": "2.2 Subscription And Fees",
+      "evidence": "All Fees are non-cancellable and non-refundable.",
+      "page": 1,
+      "actor": "Customer",
+      "params": {},
+      "explanation": "ვადამდე გასვლა აკრძალულია ან ფული ჯდება. შეიძლება გადახდა მოგიწიოთ მაშინაც, როცა ხელშეკრულება აღარ გჭირდებათ.",
+      "ask": "მოითხოვეთ გასვლის უფლება გონივრული შეტყობინებით და საფასური, რომელიც ერთი-ორი თვის გადასახადს არ აღემატება.",
+      "source": "rules",
+      "title": "ვადამდე გასვლა რთული ან ძვირია"
+    },
+    {
+      "risk": "lock_in",
+      "severity": "high",
+      "clause_id": "c10",
+      "clause_label": "3.3 Term And Renewal",
+      "evidence": "If the Customer terminates this Agreement before the end of the Initial Term, all Fees for the remainder of the Initial Term shall become immediately due and payable.",
+      "page": 1,
+      "actor": "Customer",
+      "params": {},
+      "explanation": "ვადამდე გასვლა აკრძალულია ან ფული ჯდება. შეიძლება გადახდა მოგიწიოთ მაშინაც, როცა ხელშეკრულება აღარ გჭირდებათ.",
+      "ask": "მოითხოვეთ გასვლის უფლება გონივრული შეტყობინებით და საფასური, რომელიც ერთი-ორი თვის გადასახადს არ აღემატება.",
+      "source": "rules",
+      "title": "ვადამდე გასვლა რთული ან ძვირია"
+    },
+    {
+      "risk": "penalty",
+      "severity": "high",
+      "clause_id": "c6",
+      "clause_label": "2.3 Subscription And Fees",
+      "evidence": "Overdue amounts shall bear interest at 3% per month until paid in full.",
+      "page": 1,
+      "actor": "Customer",
+      "params": {
+        "percent": 3.0,
+        "period": "month",
+        "annual": 36.5
+      },
+      "explanation": "თქვენ იხდით ჯარიმას 3% თვეში, ანუ დაახლოებით 36.5% წელიწადში. ასეთი ჯარიმა სწრაფად შეიძლება თავდაპირველ თანხაზე დიდი გახდეს.",
+      "ask": "მოითხოვეთ საშეღავათო პერიოდი და ჯარიმის ზედა ზღვარი (მაგალითად თანხის 10%). შეამოწმეთ, ზღუდავს თუ არა მას ადგილობრივი კანონი.",
+      "source": "rules",
+      "title": "ჯარიმა, დაგვიანების საფასური ან წინასწარ განსაზღვრული ზიანი"
+    },
+    {
+      "risk": "liability_cap",
+      "severity": "high",
+      "clause_id": "c16",
+      "clause_label": "6.2 Warranties And Liability",
+      "evidence": "In no event shall the Provider's aggregate liability exceed the Fees paid by the Customer in the one (1) month preceding the claim.",
+      "page": 1,
+      "actor": "Provider",
+      "params": {
+        "window": "short"
+      },
+      "explanation": "მომწოდებელი საკუთარ პასუხისმგებლობას ზღუდავს ძალიან მოკლე პერიოდში გადახდილი თანხით ან გამორიცხავს. თუ ზიანს მოგაყენებთ, შეიძლება ცოტა ან საერთოდ ვერაფერი აინაზღაუროთ.",
+      "ask": "მოითხოვეთ ორმხრივი ზღვარი, მინიმუმ 12 თვის საფასურის ოდენობით, და გამონაკლისი გაუფრთხილებლობის, განზრახვის, მონაცემების გაჟონვისა და ჯანმრთელობის დაზიანებისთვის.",
+      "source": "rules",
+      "title": "მეორე მხარე საკუთარ პასუხისმგებლობას ზღუდავს ან გამორიცხავს"
+    },
+    {
+      "risk": "indemnity",
+      "severity": "high",
+      "clause_id": "c17",
+      "clause_label": "6.3 Warranties And Liability",
+      "evidence": "The Customer shall indemnify, defend and hold harmless the Provider from and against any and all claims, losses and expenses arising out of the Customer's use of the Services.",
+      "page": 1,
+      "actor": "Customer",
+      "params": {},
+      "explanation": "თქვენ უნდა აუნაზღაუროთ მეორე მხარეს ზარალი და იურიდიული ხარჯები, შესაძლოა მაშინაც, როცა თქვენი ბრალი არ არის.",
+      "ask": "მოითხოვეთ ორმხრივი ვალდებულება, მხოლოდ თქვენი დარღვევით ან გაუფრთხილებლობით გამოწვეულ შემთხვევებზე და პასუხისმგებლობის ზღვრის ფარგლებში.",
+      "source": "rules",
+      "title": "თქვენ უნდა აუნაზღაუროთ მეორე მხარეს ზარალი (ინდემნიტეტი)"
+    },
+    {
+      "risk": "data_use",
+      "severity": "high",
+      "clause_id": "c13",
+      "clause_label": "5.1 Customer Data",
+      "evidence": "The Customer grants the Provider a perpetual, irrevocable, worldwide licence to use Customer Data to train and improve its machine learning models and for any other business purpose.",
+      "page": 1,
+      "actor": "Provider",
+      "params": {},
+      "explanation": "მომწოდებელს შეუძლია თქვენი მონაცემები ან კონტენტი საკუთარი მიზნებისთვის გამოიყენოს: გაზიარება, გაყიდვა, მარკეტინგი ან AI მოდელების გაწვრთნა.",
+      "ask": "დაუშვით მონაცემების გამოყენება მხოლოდ მომსახურების გასაწევად. მოითხოვეთ AI-ს გაწვრთნაზე, მარკეტინგსა და გაზიარებაზე უარის თქმის უფლება და წაშლა ხელშეკრულების ბოლოს.",
+      "source": "rules",
+      "title": "მეორე მხარეს შეუძლია თქვენი მონაცემების საკუთარი მიზნებისთვის გამოყენება"
+    },
+    {
+      "risk": "rights_waiver",
+      "severity": "high",
+      "clause_id": "c19",
+      "clause_label": "7.2 Disputes",
+      "evidence": "The Customer waives any right to participate in a class action.",
+      "page": 1,
+      "actor": "Customer",
+      "params": {},
+      "explanation": "თქვენ უარს ამბობთ უფლებებზე, მაგალითად ჯგუფურ სარჩელზე, ნაფიც მსაჯულებზე ან მოთხოვნებზე, რომელთა შესახებაც ჯერ არ იცით.",
+      "ask": "მოითხოვეთ ამ პუნქტის ამოღება. ბევრი ასეთი უარი მომხმარებლებისა და დასაქმებულების მიმართ ძალას ვერ იძენს, ამიტომ ადგილობრივი კანონი შეამოწმეთ.",
+      "source": "rules",
+      "title": "თქვენ უარს ამბობთ კანონიერ უფლებებზე"
+    },
+    {
+      "risk": "non_refundable",
+      "severity": "medium",
+      "clause_id": "c5",
+      "clause_label": "2.2 Subscription And Fees",
+      "evidence": "All Fees are non-cancellable and non-refundable.",
+      "page": 1,
+      "actor": "Customer",
+      "params": {},
+      "explanation": "გადახდილი თანხა არ ბრუნდება, მაშინაც კი, თუ ხელშეკრულება ადრე შეწყდა ან ის, რაშიც გადაიხადეთ, არ მიგიღიათ.",
+      "ask": "მოითხოვეთ პროპორციული დაბრუნება ვადამდე შეწყვეტისას, ხოლო დეპოზიტის დაბრუნება დოკუმენტურად დადასტურებული ზიანის გამოკლებით.",
+      "source": "rules",
+      "title": "გადახდილი თანხა არ ბრუნდება"
+    },
+    {
+      "risk": "dispute_forum",
+      "severity": "medium",
+      "clause_id": "c19",
+      "clause_label": "7.2 Disputes",
+      "evidence": "Any dispute shall be finally resolved by binding arbitration in Wilmington, Delaware.",
+      "page": 1,
+      "actor": null,
+      "params": {
+        "place": "Wilmington, Delaware",
+        "arbitration": true
+      },
+      "explanation": "დავა განიხილება არბიტრაჟში (Wilmington, Delaware). იქ საქმის წარმოება შეიძლება ძვირი ან პრაქტიკულად შეუძლებელი იყოს.",
+      "ask": "მოითხოვეთ თქვენი ადგილსამყოფლის სასამართლო, ან მინიმუმ მცირე დავებისთვის ადგილობრივ სასამართლოზე მიმართვის უფლება.",
+      "source": "rules",
+      "title": "დავები მხოლოდ კონკრეტულ სასამართლოში ან არბიტრაჟში განიხილება"
+    },
+    {
+      "risk": "warranty_disclaimer",
+      "severity": "medium",
+      "clause_id": "c15",
+      "clause_label": "6.1 Warranties And Liability",
+      "evidence": "The Services are provided \"as is\" and \"as available\", and the Provider disclaims all warranties, express or implied.",
+      "page": 1,
+      "actor": "Provider",
+      "params": {},
+      "explanation": "მომწოდებელი არაფერს გპირდებათ იმაზე, იმუშავებს თუ არა პროდუქტი ან მომსახურება და მოერგება თუ არა თქვენს მიზანს.",
+      "ask": "მოითხოვეთ ძირითადი გარანტია, რომ ის აღწერილისამებრ მუშაობს, და გამოსწორება, შეცვლა ან თანხის დაბრუნება, თუ არ მუშაობს.",
+      "source": "rules",
+      "title": "არანაირი გარანტია, რომ პროდუქტი ან მომსახურება იმუშავებს"
+    },
+    {
+      "risk": "assignment_free",
+      "severity": "low",
+      "clause_id": "c20",
+      "clause_label": "8.1 General",
+      "evidence": "The Provider may assign this Agreement to any third party without the Customer's consent.",
+      "page": 2,
+      "actor": "Provider",
+      "params": {},
+      "explanation": "მომწოდებელს შეუძლია ხელშეკრულება თქვენი თანხმობის გარეშე სხვა კომპანიას გადასცეს. შეიძლება ისეთ მხარესთან მოგიწიოთ საქმე, რომელიც არ აგირჩევიათ.",
+      "ask": "მოითხოვეთ, რომ გადაცემას თქვენი თანხმობა სჭირდებოდეს, ან უფასოდ გასვლის უფლება გადაცემის შემთხვევაში.",
+      "source": "rules",
+      "title": "მეორე მხარეს შეუძლია ხელშეკრულების სხვისთვის გადაცემა"
+    }
+  ],
+  "favourable": [],
+  "gaps": [
+    {
+      "key": "no_exit_for_you",
+      "severity": "medium",
+      "explanation": "ხელშეკრულება ვადამდე შეწყვეტის უფლებას არ გაძლევთ."
+    },
+    {
+      "key": "no_cap_for_you",
+      "severity": "low",
+      "explanation": "არაფერი ზღუდავს, რამდენის გადახდა მოგიწევთ, თუ რამე არასწორად წავა."
+    }
+  ],
+  "disclaimer": "Automated review, not legal advice.",
+  "language": "ka"
+}

@@ -1,0 +1,86 @@
+{"id": "d001", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider may amend this Agreement from time to time in its sole discretion; amended terms take effect when published.", "labels": ["unilateral_change"]}
+{"id": "d002", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider may change the features of the Services without notice.", "labels": ["unilateral_change"]}
+{"id": "d003", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Prices are fixed for the Initial Term and may only be changed by mutual written agreement.", "labels": []}
+{"id": "d004", "parties": ["you", "we"], "party": "you", "text": "We reserve the right to change our fees at any time.", "labels": ["unilateral_change"]}
+{"id": "d005", "parties": ["Company", "Employee"], "party": "Employee", "text": "The Company may unilaterally amend the bonus scheme at any time.", "labels": ["unilateral_change"]}
+{"id": "d006", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "No change to the rent shall be valid unless agreed in writing by both the Landlord and the Tenant.", "labels": []}
+{"id": "d007", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider may terminate this Agreement for any reason upon ten (10) days' written notice.", "labels": ["termination_convenience"]}
+{"id": "d008", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider may terminate this Agreement if Customer fails to pay any undisputed invoice within thirty (30) days after written notice of non-payment.", "labels": []}
+{"id": "d009", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "The Landlord may end this lease at any time without giving a reason.", "labels": ["termination_convenience"]}
+{"id": "d010", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Either party may terminate this Agreement at any time upon fourteen (14) days' written notice.", "labels": []}
+{"id": "d011", "parties": ["Company", "Employee"], "party": "Employee", "text": "The Company may dismiss the Employee at any time without cause and without notice.", "labels": ["termination_convenience"]}
+{"id": "d012", "parties": ["you", "we"], "party": "you", "text": "You can close your account at any time.", "labels": []}
+{"id": "d013", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Following the Initial Term, this Agreement will automatically renew for successive one-year terms unless Customer provides notice of non-renewal at least sixty (60) days prior to the renewal date.", "labels": ["auto_renewal"]}
+{"id": "d014", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "At the end of the term, the lease shall be extended automatically for a further year unless the Tenant objects in writing three months in advance.", "labels": ["auto_renewal"]}
+{"id": "d015", "parties": ["Provider", "Customer"], "party": "Customer", "text": "This Agreement expires at the end of the Initial Term and does not renew.", "labels": []}
+{"id": "d016", "parties": ["you", "we"], "party": "you", "text": "Memberships auto-renew at the then-current price.", "labels": ["auto_renewal"]}
+{"id": "d017", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Customer may not terminate this Agreement during the Initial Term of thirty-six (36) months.", "labels": ["lock_in"]}
+{"id": "d018", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "If the Tenant terminates early, the Tenant must pay the rent for the remainder of the term.", "labels": ["lock_in"]}
+{"id": "d019", "parties": ["you", "we"], "party": "you", "text": "If you cancel within the minimum period of 24 months, an early cancellation fee of GEL 300 applies.", "labels": ["lock_in"]}
+{"id": "d020", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Client may terminate this Agreement at any time by paying Contractor for the work completed.", "labels": ["termination_convenience"]}
+{"id": "d021", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Setup fees are non-refundable.", "labels": ["non_refundable"]}
+{"id": "d022", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "The Tenant forfeits the entire deposit if the Tenant leaves before the end of the lease for any reason.", "labels": ["non_refundable", "lock_in"]}
+{"id": "d023", "parties": ["you", "we"], "party": "you", "text": "If you are not satisfied, you may request a full refund within 30 days of purchase.", "labels": []}
+{"id": "d024", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Overdue amounts shall bear interest at 3% per month.", "labels": ["penalty"]}
+{"id": "d025", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Contractor shall pay a penalty of USD 200 for each day by which delivery is late.", "labels": ["penalty"]}
+{"id": "d026", "parties": ["Provider", "Customer"], "party": "Provider", "text": "Overdue amounts shall bear interest at 3% per month.", "labels": []}
+{"id": "d027", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "A fine of GEL 50 is charged for each day the rent remains unpaid.", "labels": ["penalty"]}
+{"id": "d028", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Invoices are payable within one hundred and twenty days after the end of the month in which they are received.", "labels": ["slow_payment"]}
+{"id": "d029", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Client shall pay Contractor's invoices within 15 days.", "labels": []}
+{"id": "d030", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Payment will be made once the Client is fully satisfied with the work.", "labels": ["slow_payment"]}
+{"id": "d031", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Client shall pay within sixty (60) days of receiving a correct invoice.", "labels": ["slow_payment"]}
+{"id": "d032", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider shall not be liable for any damages arising from the use of or inability to use the Services.", "labels": ["liability_cap"]}
+{"id": "d033", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider's total liability shall be limited to the Fees paid by Customer in the three (3) months before the claim.", "labels": ["liability_cap"]}
+{"id": "d034", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Neither party shall be liable to the other for any indirect or consequential loss.", "labels": []}
+{"id": "d035", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "The Landlord accepts no liability for interruptions in the supply of water, gas or electricity.", "labels": ["liability_cap"]}
+{"id": "d036", "parties": ["you", "we"], "party": "you", "text": "Our liability to you is limited to the amount you paid us in the last month.", "labels": ["liability_cap"]}
+{"id": "d037", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Contractor's liability under this Agreement shall be unlimited.", "labels": ["unlimited_liability"]}
+{"id": "d038", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Contractor's total liability shall not exceed the total fees paid under this Agreement.", "labels": []}
+{"id": "d039", "parties": ["Client", "Contractor"], "party": "Client", "text": "Contractor's liability under this Agreement shall be unlimited.", "labels": []}
+{"id": "d040", "parties": ["Discloser", "Recipient"], "party": "Recipient", "text": "The Recipient shall be liable for any and all damages, direct or indirect, resulting from disclosure of Confidential Information.", "labels": ["unlimited_liability"]}
+{"id": "d041", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Customer agrees to defend and indemnify Provider against all claims arising from Customer Data.", "labels": ["indemnity"]}
+{"id": "d042", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Contractor shall indemnify Client and hold Client harmless from any and all claims, damages, costs and attorney fees, howsoever arising.", "labels": ["indemnity"]}
+{"id": "d043", "parties": ["Client", "Contractor"], "party": "Client", "text": "Contractor shall indemnify Client and hold Client harmless from any and all claims, damages, costs and attorney fees, howsoever arising.", "labels": []}
+{"id": "d044", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Each party agrees to indemnify the other for losses caused by its breach of this Agreement.", "labels": []}
+{"id": "d045", "parties": ["you", "we"], "party": "you", "text": "You agree to indemnify and hold us harmless from any claims made by third parties related to your use of the app.", "labels": ["indemnity"]}
+{"id": "d046", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Contractor assigns to Client all intellectual property rights in all work product created by Contractor at any time during the term, including work unrelated to Client's business.", "labels": ["ip_assignment"]}
+{"id": "d047", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Ownership of the Deliverables passes to Client upon payment in full of the relevant invoice.", "labels": []}
+{"id": "d048", "parties": ["Company", "Employee"], "party": "Employee", "text": "All inventions made by the Employee during employment, whether during or outside working hours and whether or not using Company resources, belong to the Company.", "labels": ["ip_assignment"]}
+{"id": "d049", "parties": ["Company", "Employee"], "party": "Employee", "text": "Inventions made by the Employee in the course of the Employee's duties belong to the Company.", "labels": []}
+{"id": "d050", "parties": ["Company", "Employee"], "party": "Employee", "text": "The Employee shall not, for two years after the end of employment, work for any competitor of the Company in Georgia.", "labels": ["non_compete"]}
+{"id": "d051", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Contractor shall work exclusively for Client during the term and shall not accept engagements from any other client.", "labels": ["non_compete"]}
+{"id": "d052", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Contractor is free to provide services to other clients, provided it does not disclose Client's Confidential Information.", "labels": []}
+{"id": "d053", "parties": ["you", "we"], "party": "you", "text": "We may sell or rent your personal information to third parties.", "labels": ["data_use"]}
+{"id": "d054", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Customer grants Provider a perpetual, irrevocable licence to use, copy and commercialise Customer Data.", "labels": ["data_use"]}
+{"id": "d055", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider will not use Customer Data for any purpose other than providing the Services.", "labels": []}
+{"id": "d056", "parties": ["you", "we"], "party": "you", "text": "We may use the content of your messages to improve our artificial intelligence models.", "labels": ["data_use"]}
+{"id": "d057", "parties": ["Provider", "Customer"], "party": "Customer", "text": "All disputes shall be settled exclusively by the courts of Delaware.", "labels": ["dispute_forum"]}
+{"id": "d058", "parties": ["you", "we"], "party": "you", "text": "Any dispute will be resolved through binding individual arbitration rather than in court.", "labels": ["dispute_forum"]}
+{"id": "d059", "parties": ["Provider", "Customer"], "party": "Customer", "text": "This Agreement shall be governed by and construed in accordance with the laws of England and Wales.", "labels": []}
+{"id": "d060", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "Disputes shall be resolved by the courts of Georgia in accordance with Georgian law.", "labels": []}
+{"id": "d061", "parties": ["you", "we"], "party": "you", "text": "You agree to waive any right to participate in a class action lawsuit against us.", "labels": ["rights_waiver"]}
+{"id": "d062", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Customer waives any right to set-off against amounts payable under this Agreement.", "labels": ["rights_waiver"]}
+{"id": "d063", "parties": ["Company", "Employee"], "party": "Employee", "text": "The Employee waives all claims against the Company arising from the employment, known or unknown.", "labels": ["rights_waiver"]}
+{"id": "d064", "parties": ["Provider", "Customer"], "party": "Customer", "text": "No claim may be brought more than six months after the event giving rise to it.", "labels": ["rights_waiver"]}
+{"id": "d065", "parties": ["Provider", "Customer"], "party": "Customer", "text": "The Software is supplied \"as is\" without warranty of any kind.", "labels": ["warranty_disclaimer"]}
+{"id": "d066", "parties": ["you", "we"], "party": "you", "text": "We make no warranties about the accuracy or reliability of the service.", "labels": ["warranty_disclaimer"]}
+{"id": "d067", "parties": ["Client", "Contractor"], "party": "Client", "text": "Contractor warrants that the Deliverables will be free from material defects for ninety (90) days after acceptance.", "labels": []}
+{"id": "d068", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider may transfer this Agreement to any affiliate or successor without notice to Customer.", "labels": ["assignment_free"]}
+{"id": "d069", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "The Landlord may assign its rights under this lease to any third party.", "labels": ["assignment_free"]}
+{"id": "d070", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Either party may assign this Agreement to a successor of its business with notice to the other party.", "labels": []}
+{"id": "d071", "parties": ["Discloser", "Recipient"], "party": "Recipient", "text": "The Recipient shall keep the Confidential Information secret and use it only for the Purpose.", "labels": []}
+{"id": "d072", "parties": ["Company", "Employee"], "party": "Employee", "text": "The Employee is entitled to 24 working days of paid annual leave.", "labels": []}
+{"id": "d073", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider shall provide support by email on business days from 9:00 to 18:00.", "labels": []}
+{"id": "d074", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "The Tenant shall keep the premises clean and in good condition.", "labels": []}
+{"id": "d075", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "Contractor shall deliver the website within six weeks after the Client provides all content.", "labels": []}
+{"id": "d076", "parties": ["Supplier", "Distributor"], "party": "Distributor", "text": "Supplier may terminate this Agreement at any time upon thirty days' notice without giving reasons.", "labels": ["termination_convenience"]}
+{"id": "d077", "parties": ["Supplier", "Distributor"], "party": "Distributor", "text": "Distributor shall not distribute products that compete with the Products anywhere in the Territory for three years after termination.", "labels": ["non_compete"]}
+{"id": "d078", "parties": ["Supplier", "Distributor"], "party": "Distributor", "text": "Supplier may modify its price list unilaterally, effective immediately.", "labels": ["unilateral_change"]}
+{"id": "d079", "parties": ["you", "we"], "party": "you", "text": "We may terminate your access to the service at our discretion.", "labels": ["termination_convenience"]}
+{"id": "d080", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Customer shall pay all Fees within thirty (30) days of the invoice date.", "labels": []}
+{"id": "d081", "parties": ["Landlord", "Tenant"], "party": "Tenant", "text": "Tenant shall be liable for all damage to the premises, of whatever nature and however caused.", "labels": ["unlimited_liability"]}
+{"id": "d082", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider shall indemnify Customer against claims that the Software infringes a patent.", "labels": []}
+{"id": "d083", "parties": ["you", "we"], "party": "you", "text": "Subscription fees are charged in advance and are not refundable, even if you cancel mid-period.", "labels": ["non_refundable"]}
+{"id": "d084", "parties": ["Company", "Employee"], "party": "Employee", "text": "If the Employee leaves within 12 months, the Employee shall repay the signing bonus in full.", "labels": ["lock_in"]}
+{"id": "d085", "parties": ["Provider", "Customer"], "party": "Customer", "text": "Provider may subcontract any of its obligations without Customer's consent.", "labels": []}
+{"id": "d086", "parties": ["Client", "Contractor"], "party": "Contractor", "text": "The Contractor's rate may only be changed with the written agreement of both parties.", "labels": []}

@@ -1,0 +1,168 @@
+{
+  "title": "RESIDENTIAL LEASE AGREEMENT",
+  "source": "residential-lease.pdf",
+  "pages": 1,
+  "clauses": 16,
+  "parties": [
+    "Landlord",
+    "Tenant"
+  ],
+  "party": "Tenant",
+  "engine": "rules",
+  "risk_index": 95,
+  "grade": "very high",
+  "findings": [
+    {
+      "risk": "unilateral_change",
+      "severity": "high",
+      "clause_id": "c6",
+      "clause_label": "2.3 Rent And Deposit",
+      "evidence": "The Landlord may increase the rent at any time during the lease term by notifying the Tenant in writing.",
+      "page": 1,
+      "actor": "Landlord",
+      "params": {},
+      "explanation": "The Landlord can change the terms, prices or services on its own at any time. You would be bound by conditions you never agreed to.",
+      "ask": "Ask that changes need your written agreement, or at least 30 days' notice and the right to leave without cost if you do not accept them.",
+      "source": "rules",
+      "title": "The other side can change the deal on its own"
+    },
+    {
+      "risk": "auto_renewal",
+      "severity": "high",
+      "clause_id": "c3",
+      "clause_label": "1.2 Term",
+      "evidence": "At the end of the term, the lease shall be extended automatically for a further year unless the Tenant objects in writing three (3) months in advance.",
+      "page": 1,
+      "actor": "Tenant",
+      "params": {
+        "notice_days": 90.0
+      },
+      "explanation": "The contract renews by itself unless you cancel at least 3 months before the end. If you miss that deadline, you are bound for another period.",
+      "ask": "Put the cancellation deadline in your calendar now. Ask for a short notice period (30 days or less) and a reminder before each renewal.",
+      "source": "rules",
+      "title": "Automatic renewal"
+    },
+    {
+      "risk": "lock_in",
+      "severity": "high",
+      "clause_id": "c8",
+      "clause_label": "3.1 Early Termination",
+      "evidence": "If the Tenant leaves before the end of the lease term, the Tenant must pay the rent for the remainder of the term.",
+      "page": 1,
+      "actor": "Tenant",
+      "params": {},
+      "explanation": "Leaving early is not allowed or costs money. You may have to keep paying even if you no longer use or need the contract.",
+      "ask": "Ask for a right to leave with reasonable notice, and a fee capped at one or two months of payments.",
+      "source": "rules",
+      "title": "Hard or costly to leave early"
+    },
+    {
+      "risk": "non_refundable",
+      "severity": "high",
+      "clause_id": "c7",
+      "clause_label": "2.4 Rent And Deposit",
+      "evidence": "The security deposit is non-refundable and shall be retained by the Landlord upon expiry of the lease.",
+      "page": 1,
+      "actor": "Tenant",
+      "params": {},
+      "explanation": "Money you pay is not returned, even if the contract ends early or you do not get what you paid for.",
+      "ask": "Ask for a pro-rata refund if the contract ends early, and for any deposit to be returned minus documented damage.",
+      "source": "rules",
+      "title": "Money you pay is not refunded"
+    },
+    {
+      "risk": "penalty",
+      "severity": "high",
+      "clause_id": "c5",
+      "clause_label": "2.2 Rent And Deposit",
+      "evidence": "Rent paid after the fifth day of the month shall bear a late charge of 1% of the monthly rent for each day of delay.",
+      "page": 1,
+      "actor": "Tenant",
+      "params": {
+        "percent": 1.0,
+        "period": "day",
+        "annual": 365.0,
+        "per_day": true
+      },
+      "explanation": "You pay a penalty of 1% per day, about 365% a year. Penalties like this can quickly grow larger than the original amount.",
+      "ask": "Ask for a grace period and a cap on the total penalty (for example 10% of the amount), and check whether local law limits it.",
+      "source": "rules",
+      "title": "Penalties, late fees or liquidated damages"
+    },
+    {
+      "risk": "liability_cap",
+      "severity": "high",
+      "clause_id": "c12",
+      "clause_label": "5.1 Liability",
+      "evidence": "The Landlord shall not be responsible for any loss of or damage to the Tenant's belongings, howsoever caused, including through the Landlord's negligence.",
+      "page": 1,
+      "actor": "Landlord",
+      "params": {},
+      "explanation": "The Landlord limits or excludes its own liability. If it causes you a loss, you may get back little or nothing.",
+      "ask": "Ask for a cap that applies to both sides and is at least 12 months of fees, with no cap for negligence, wilful misconduct, data breaches or injury.",
+      "source": "rules",
+      "title": "The other side limits or excludes its own liability"
+    },
+    {
+      "risk": "indemnity",
+      "severity": "high",
+      "clause_id": "c13",
+      "clause_label": "5.2 Liability",
+      "evidence": "The Tenant agrees to indemnify and hold the Landlord harmless from any claim for injury or damage occurring on the Premises, regardless of cause.",
+      "page": 1,
+      "actor": "Tenant",
+      "params": {},
+      "explanation": "You must pay the other side's losses and legal costs, possibly even when the problem is not your fault.",
+      "ask": "Ask for a mutual indemnity, limited to claims caused by your own breach or negligence and covered by the liability cap.",
+      "source": "rules",
+      "title": "You must cover the other side's losses (indemnity)"
+    },
+    {
+      "risk": "termination_convenience",
+      "severity": "medium",
+      "clause_id": "c9",
+      "clause_label": "3.2 Early Termination",
+      "evidence": "The Landlord may end this lease at any time without giving a reason by giving the Tenant fourteen (14) days' notice.",
+      "page": 1,
+      "actor": "Landlord",
+      "params": {
+        "notice_days": 14.0
+      },
+      "explanation": "The Landlord can end the contract without giving any reason with only 14 days notice. You could lose the service, the home or the income at short notice.",
+      "ask": "Ask for the same right for both sides, at least 30 days' notice, and payment for work done or a refund of prepaid amounts.",
+      "source": "rules",
+      "title": "The other side can end the contract without a reason"
+    },
+    {
+      "risk": "dispute_forum",
+      "severity": "medium",
+      "clause_id": "c15",
+      "clause_label": "6.2 Disputes",
+      "evidence": "The courts of the city of Batumi shall have exclusive jurisdiction over any dispute arising under this Lease.",
+      "page": 1,
+      "actor": null,
+      "params": {
+        "place": "Batumi"
+      },
+      "explanation": "Disputes must be decided only by the courts of Batumi. Going there may be expensive or impractical for you.",
+      "ask": "Ask for the courts where you are based, or at least the right to use local courts for small claims.",
+      "source": "rules",
+      "title": "Disputes must go to one chosen court or to arbitration"
+    }
+  ],
+  "favourable": [],
+  "gaps": [
+    {
+      "key": "no_exit_for_you",
+      "severity": "medium",
+      "explanation": "The contract gives you no right to end it early."
+    },
+    {
+      "key": "no_cap_for_you",
+      "severity": "low",
+      "explanation": "Nothing limits how much you could owe if something goes wrong."
+    }
+  ],
+  "disclaimer": "Automated review, not legal advice.",
+  "language": "en"
+}

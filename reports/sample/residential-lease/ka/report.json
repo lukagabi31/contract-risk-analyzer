@@ -1,0 +1,168 @@
+{
+  "title": "RESIDENTIAL LEASE AGREEMENT",
+  "source": "residential-lease.pdf",
+  "pages": 1,
+  "clauses": 16,
+  "parties": [
+    "Landlord",
+    "Tenant"
+  ],
+  "party": "Tenant",
+  "engine": "rules",
+  "risk_index": 95,
+  "grade": "very high",
+  "findings": [
+    {
+      "risk": "unilateral_change",
+      "severity": "high",
+      "clause_id": "c6",
+      "clause_label": "2.3 Rent And Deposit",
+      "evidence": "The Landlord may increase the rent at any time during the lease term by notifying the Tenant in writing.",
+      "page": 1,
+      "actor": "Landlord",
+      "params": {},
+      "explanation": "გამქირავებელს შეუძლია პირობები, ფასები ან მომსახურება ცალმხრივად შეცვალოს ნებისმიერ დროს. თქვენ შეიძლება ისეთი პირობები დაგევალოთ, რაზეც არ დათანხმებულხართ.",
+      "ask": "მოითხოვეთ, რომ ცვლილებას თქვენი წერილობითი თანხმობა სჭირდებოდეს, ან მინიმუმ 30 დღით ადრე შეტყობინება და უფასოდ გასვლის უფლება.",
+      "source": "rules",
+      "title": "მეორე მხარეს შეუძლია პირობების ცალმხრივად შეცვლა"
+    },
+    {
+      "risk": "auto_renewal",
+      "severity": "high",
+      "clause_id": "c3",
+      "clause_label": "1.2 Term",
+      "evidence": "At the end of the term, the lease shall be extended automatically for a further year unless the Tenant objects in writing three (3) months in advance.",
+      "page": 1,
+      "actor": "Tenant",
+      "params": {
+        "notice_days": 90.0
+      },
+      "explanation": "ხელშეკრულება თავისით გრძელდება, თუ ვადის ბოლომდე მინიმუმ 3 თვეით ადრე არ გააუქმებთ. ვადის გაცდენის შემთხვევაში კიდევ ერთი პერიოდით ხართ ვალდებული.",
+      "ask": "გაუქმების ბოლო ვადა ახლავე ჩაწერეთ კალენდარში. მოითხოვეთ მოკლე შეტყობინების ვადა (30 დღე ან ნაკლები) და შეხსენება ყოველ გაგრძელებამდე.",
+      "source": "rules",
+      "title": "ავტომატური გაგრძელება"
+    },
+    {
+      "risk": "lock_in",
+      "severity": "high",
+      "clause_id": "c8",
+      "clause_label": "3.1 Early Termination",
+      "evidence": "If the Tenant leaves before the end of the lease term, the Tenant must pay the rent for the remainder of the term.",
+      "page": 1,
+      "actor": "Tenant",
+      "params": {},
+      "explanation": "ვადამდე გასვლა აკრძალულია ან ფული ჯდება. შეიძლება გადახდა მოგიწიოთ მაშინაც, როცა ხელშეკრულება აღარ გჭირდებათ.",
+      "ask": "მოითხოვეთ გასვლის უფლება გონივრული შეტყობინებით და საფასური, რომელიც ერთი-ორი თვის გადასახადს არ აღემატება.",
+      "source": "rules",
+      "title": "ვადამდე გასვლა რთული ან ძვირია"
+    },
+    {
+      "risk": "non_refundable",
+      "severity": "high",
+      "clause_id": "c7",
+      "clause_label": "2.4 Rent And Deposit",
+      "evidence": "The security deposit is non-refundable and shall be retained by the Landlord upon expiry of the lease.",
+      "page": 1,
+      "actor": "Tenant",
+      "params": {},
+      "explanation": "გადახდილი თანხა არ ბრუნდება, მაშინაც კი, თუ ხელშეკრულება ადრე შეწყდა ან ის, რაშიც გადაიხადეთ, არ მიგიღიათ.",
+      "ask": "მოითხოვეთ პროპორციული დაბრუნება ვადამდე შეწყვეტისას, ხოლო დეპოზიტის დაბრუნება დოკუმენტურად დადასტურებული ზიანის გამოკლებით.",
+      "source": "rules",
+      "title": "გადახდილი თანხა არ ბრუნდება"
+    },
+    {
+      "risk": "penalty",
+      "severity": "high",
+      "clause_id": "c5",
+      "clause_label": "2.2 Rent And Deposit",
+      "evidence": "Rent paid after the fifth day of the month shall bear a late charge of 1% of the monthly rent for each day of delay.",
+      "page": 1,
+      "actor": "Tenant",
+      "params": {
+        "percent": 1.0,
+        "period": "day",
+        "annual": 365.0,
+        "per_day": true
+      },
+      "explanation": "თქვენ იხდით ჯარიმას 1% დღეში, ანუ დაახლოებით 365% წელიწადში. ასეთი ჯარიმა სწრაფად შეიძლება თავდაპირველ თანხაზე დიდი გახდეს.",
+      "ask": "მოითხოვეთ საშეღავათო პერიოდი და ჯარიმის ზედა ზღვარი (მაგალითად თანხის 10%). შეამოწმეთ, ზღუდავს თუ არა მას ადგილობრივი კანონი.",
+      "source": "rules",
+      "title": "ჯარიმა, დაგვიანების საფასური ან წინასწარ განსაზღვრული ზიანი"
+    },
+    {
+      "risk": "liability_cap",
+      "severity": "high",
+      "clause_id": "c12",
+      "clause_label": "5.1 Liability",
+      "evidence": "The Landlord shall not be responsible for any loss of or damage to the Tenant's belongings, howsoever caused, including through the Landlord's negligence.",
+      "page": 1,
+      "actor": "Landlord",
+      "params": {},
+      "explanation": "გამქირავებელი საკუთარ პასუხისმგებლობას ზღუდავს ან გამორიცხავს. თუ ზიანს მოგაყენებთ, შეიძლება ცოტა ან საერთოდ ვერაფერი აინაზღაუროთ.",
+      "ask": "მოითხოვეთ ორმხრივი ზღვარი, მინიმუმ 12 თვის საფასურის ოდენობით, და გამონაკლისი გაუფრთხილებლობის, განზრახვის, მონაცემების გაჟონვისა და ჯანმრთელობის დაზიანებისთვის.",
+      "source": "rules",
+      "title": "მეორე მხარე საკუთარ პასუხისმგებლობას ზღუდავს ან გამორიცხავს"
+    },
+    {
+      "risk": "indemnity",
+      "severity": "high",
+      "clause_id": "c13",
+      "clause_label": "5.2 Liability",
+      "evidence": "The Tenant agrees to indemnify and hold the Landlord harmless from any claim for injury or damage occurring on the Premises, regardless of cause.",
+      "page": 1,
+      "actor": "Tenant",
+      "params": {},
+      "explanation": "თქვენ უნდა აუნაზღაუროთ მეორე მხარეს ზარალი და იურიდიული ხარჯები, შესაძლოა მაშინაც, როცა თქვენი ბრალი არ არის.",
+      "ask": "მოითხოვეთ ორმხრივი ვალდებულება, მხოლოდ თქვენი დარღვევით ან გაუფრთხილებლობით გამოწვეულ შემთხვევებზე და პასუხისმგებლობის ზღვრის ფარგლებში.",
+      "source": "rules",
+      "title": "თქვენ უნდა აუნაზღაუროთ მეორე მხარეს ზარალი (ინდემნიტეტი)"
+    },
+    {
+      "risk": "termination_convenience",
+      "severity": "medium",
+      "clause_id": "c9",
+      "clause_label": "3.2 Early Termination",
+      "evidence": "The Landlord may end this lease at any time without giving a reason by giving the Tenant fourteen (14) days' notice.",
+      "page": 1,
+      "actor": "Landlord",
+      "params": {
+        "notice_days": 14.0
+      },
+      "explanation": "გამქირავებელს შეუძლია ხელშეკრულება ყოველგვარი მიზეზის გარეშე შეწყვიტოს მხოლოდ 14 დღე-იანი შეტყობინებით. შეიძლება მოულოდნელად დაკარგოთ მომსახურება, საცხოვრებელი ან შემოსავალი.",
+      "ask": "მოითხოვეთ იგივე უფლება ორივე მხარისთვის, მინიმუმ 30 დღიანი შეტყობინება და შესრულებული სამუშაოს ანაზღაურება ან წინასწარ გადახდილის დაბრუნება.",
+      "source": "rules",
+      "title": "მეორე მხარეს შეუძლია ხელშეკრულების მიზეზის გარეშე შეწყვეტა"
+    },
+    {
+      "risk": "dispute_forum",
+      "severity": "medium",
+      "clause_id": "c15",
+      "clause_label": "6.2 Disputes",
+      "evidence": "The courts of the city of Batumi shall have exclusive jurisdiction over any dispute arising under this Lease.",
+      "page": 1,
+      "actor": null,
+      "params": {
+        "place": "Batumi"
+      },
+      "explanation": "დავა განიხილება მხოლოდ ამ სასამართლოში: Batumi. იქ საქმის წარმოება შეიძლება ძვირი ან პრაქტიკულად შეუძლებელი იყოს.",
+      "ask": "მოითხოვეთ თქვენი ადგილსამყოფლის სასამართლო, ან მინიმუმ მცირე დავებისთვის ადგილობრივ სასამართლოზე მიმართვის უფლება.",
+      "source": "rules",
+      "title": "დავები მხოლოდ კონკრეტულ სასამართლოში ან არბიტრაჟში განიხილება"
+    }
+  ],
+  "favourable": [],
+  "gaps": [
+    {
+      "key": "no_exit_for_you",
+      "severity": "medium",
+      "explanation": "ხელშეკრულება ვადამდე შეწყვეტის უფლებას არ გაძლევთ."
+    },
+    {
+      "key": "no_cap_for_you",
+      "severity": "low",
+      "explanation": "არაფერი ზღუდავს, რამდენის გადახდა მოგიწევთ, თუ რამე არასწორად წავა."
+    }
+  ],
+  "disclaimer": "Automated review, not legal advice.",
+  "language": "ka"
+}

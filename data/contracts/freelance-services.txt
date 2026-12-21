@@ -1,0 +1,32 @@
+FREELANCE SERVICES AGREEMENT
+
+This Agreement is made between Bright Harbour Media Ltd, a fictional company (the "Client"), and the individual named in the Statement of Work (the "Contractor").
+
+1. SERVICES
+1.1 The Contractor shall design and build the website described in the Statement of Work (the "Deliverables").
+1.2 The Contractor shall deliver the Deliverables within six (6) weeks after the Client provides all content.
+
+2. PAYMENT
+2.1 The fee for the Deliverables is EUR 4,000.
+2.2 Fees become payable only after the Client has approved the Deliverables in its sole discretion.
+2.3 The Client shall pay each approved invoice within ninety (90) days of receipt.
+2.4 If delivery is late, the Contractor shall pay liquidated damages equal to 2% of the total fee per day of delay.
+
+3. INTELLECTUAL PROPERTY
+3.1 The Contractor hereby assigns to the Client all right, title and interest in any inventions, works and ideas conceived by the Contractor during the term of this Agreement, whether or not related to the Services and whether or not made during working hours.
+
+4. RESTRICTIONS
+4.1 During the term and for two (2) years thereafter, the Contractor shall not, anywhere in the world, provide services to any competitor of the Client.
+
+5. TERMINATION
+5.1 The Client may terminate this Agreement at any time without cause and without notice.
+5.2 The Contractor may terminate this Agreement only if the Client fails to pay an approved invoice within one hundred and twenty (120) days.
+
+6. LIABILITY
+6.1 The Contractor shall be liable for all losses, damages and expenses of any kind suffered by the Client, including indirect and consequential losses and loss of profit.
+6.2 The Contractor shall indemnify and hold the Client harmless from any and all claims, howsoever arising.
+6.3 In no event shall the Client be liable to the Contractor for any damages whatsoever.
+
+7. GENERAL
+7.1 This Agreement is governed by the laws of England and Wales, and the courts of London shall have exclusive jurisdiction.
+7.2 Notices shall be given by email.
