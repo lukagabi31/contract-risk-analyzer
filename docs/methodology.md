@@ -136,8 +136,8 @@ is given when the clause, read from that side, contains the risk as defined belo
 | Set | Items | With risks | Written | Role |
 |---|---|---|---|---|
 | `dev` | 86 | 55 | after the taxonomy, while writing rules | tuning |
-| `test` | 90 | 56 | before the rules were written | one blind run on frozen rules (commit `274aed0`) |
-| `stress` | 45 | 31 | after the test run, deliberately in other drafting styles (British, licence, employment, consumer) | one blind run on frozen rules (commit `8a837c5`) |
+| `test` | 90 | 56 | before the rules were written | one blind run on frozen rules (commit `24840c5`) |
+| `stress` | 45 | 31 | after the test run, deliberately in other drafting styles (British, licence, employment, consumer) | one blind run on frozen rules (commit `fc426dd`) |
 
 All three sets were written by the same author as the rules. That is the main weakness of this evaluation: the
 `test` set shares the author's phrasing even though it was written first. The `stress` set was written to break
@@ -153,8 +153,8 @@ that link and is the better estimate of how the rules do on unfamiliar text. No 
 | stress, full engine | 0.923 | 0.387 | **0.545** | 0.490 | 0.556 | 7.1% |
 | stress, no direction logic | 0.812 | 0.419 | 0.553 | 0.524 | 0.533 | 21.4% |
 
-Raw results: [`reports/eval/test-first-run-274aed0.json`](../reports/eval/test-first-run-274aed0.json),
-[`reports/eval/stress-first-run-8a837c5.json`](../reports/eval/stress-first-run-8a837c5.json).
+Raw results: [`reports/eval/test-first-run-24840c5.json`](../reports/eval/test-first-run-24840c5.json),
+[`reports/eval/stress-first-run-fc426dd.json`](../reports/eval/stress-first-run-fc426dd.json).
 
 **Ablations.** Turning off the actor/party logic flags every match whoever it is about. Recall barely changes,
 but on the test set 10 clean or favourable clauses become false alarms (29% of clean clauses). This is the part of
