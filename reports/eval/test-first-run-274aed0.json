@@ -1,0 +1,643 @@
+{
+  "data/gold/test.jsonl": {
+    "full": {
+      "items": 90,
+      "micro": {
+        "precision": 1.0,
+        "recall": 0.948,
+        "f1": 0.973,
+        "tp": 55,
+        "fp": 0,
+        "fn": 3
+      },
+      "macro_f1": 0.965,
+      "exact_match": 0.967,
+      "clean_clauses": 34,
+      "false_alarm_rate": 0.0,
+      "per_label": {
+        "unilateral_change": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        },
+        "termination_convenience": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "auto_renewal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "lock_in": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "non_refundable": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "penalty": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "slow_payment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "liability_cap": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "unlimited_liability": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "indemnity": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "ip_assignment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "non_compete": {
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        },
+        "data_use": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "dispute_forum": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "rights_waiver": {
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        },
+        "warranty_disclaimer": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "assignment_free": {
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "errors": [
+        {
+          "id": "t047",
+          "party": "you",
+          "gold": [
+            "rights_waiver"
+          ],
+          "pred": [],
+          "text": "You waive any right to a jury trial and agree that claims may be brought only in your individual capacity and not as a plaintiff in any class action."
+        },
+        {
+          "id": "t051",
+          "party": "Customer",
+          "gold": [
+            "assignment_free"
+          ],
+          "pred": [],
+          "text": "Provider may assign or transfer this Agreement, in whole or in part, without Customer's consent."
+        },
+        {
+          "id": "t053",
+          "party": "Distributor",
+          "gold": [
+            "non_compete"
+          ],
+          "pred": [],
+          "text": "Distributor shall purchase the Products exclusively from Supplier and shall not sell any competing products during the term."
+        }
+      ]
+    },
+    "no-direction": {
+      "items": 90,
+      "micro": {
+        "precision": 0.848,
+        "recall": 0.966,
+        "f1": 0.903,
+        "tp": 56,
+        "fp": 10,
+        "fn": 2
+      },
+      "macro_f1": 0.915,
+      "exact_match": 0.867,
+      "clean_clauses": 34,
+      "false_alarm_rate": 0.294,
+      "per_label": {
+        "unilateral_change": {
+          "precision": 0.857,
+          "recall": 1.0,
+          "f1": 0.923,
+          "tp": 6,
+          "fp": 1,
+          "fn": 0
+        },
+        "termination_convenience": {
+          "precision": 0.571,
+          "recall": 1.0,
+          "f1": 0.727,
+          "tp": 4,
+          "fp": 3,
+          "fn": 0
+        },
+        "auto_renewal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "lock_in": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "non_refundable": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "penalty": {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.75,
+          "tp": 3,
+          "fp": 2,
+          "fn": 0
+        },
+        "slow_payment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "liability_cap": {
+          "precision": 0.667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "tp": 4,
+          "fp": 2,
+          "fn": 0
+        },
+        "unlimited_liability": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "indemnity": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.889,
+          "tp": 4,
+          "fp": 1,
+          "fn": 0
+        },
+        "ip_assignment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "non_compete": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "data_use": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "dispute_forum": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "rights_waiver": {
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        },
+        "warranty_disclaimer": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "assignment_free": {
+          "precision": 0.667,
+          "recall": 0.667,
+          "f1": 0.667,
+          "tp": 2,
+          "fp": 1,
+          "fn": 1
+        }
+      },
+      "errors": [
+        {
+          "id": "t002",
+          "party": "Provider",
+          "gold": [],
+          "pred": [
+            "unilateral_change"
+          ],
+          "text": "The Provider may modify these Terms at any time by posting the revised version on its website, and the Customer's continued use of the Services constitutes acceptance of the changes."
+        },
+        {
+          "id": "t005",
+          "party": "Customer",
+          "gold": [],
+          "pred": [
+            "termination_convenience"
+          ],
+          "text": "Either party may terminate this Agreement for convenience upon sixty (60) days' prior written notice to the other party."
+        },
+        {
+          "id": "t017",
+          "party": "Contractor",
+          "gold": [],
+          "pred": [
+            "penalty"
+          ],
+          "text": "If the Client pays an invoice late, the Client shall pay interest of 1.5% per month on the overdue amount."
+        },
+        {
+          "id": "t023",
+          "party": "Customer",
+          "gold": [],
+          "pred": [
+            "liability_cap"
+          ],
+          "text": "Each party's total liability under this Agreement shall not exceed the fees paid or payable in the twelve (12) months preceding the event giving rise to the claim."
+        },
+        {
+          "id": "t025",
+          "party": "Provider",
+          "gold": [],
+          "pred": [
+            "liability_cap"
+          ],
+          "text": "In no event shall Provider be liable for any indirect, incidental or consequential damages."
+        },
+        {
+          "id": "t030",
+          "party": "Customer",
+          "gold": [],
+          "pred": [
+            "indemnity"
+          ],
+          "text": "Each party shall indemnify the other against third-party claims arising from its own gross negligence or wilful misconduct."
+        },
+        {
+          "id": "t047",
+          "party": "you",
+          "gold": [
+            "rights_waiver"
+          ],
+          "pred": [],
+          "text": "You waive any right to a jury trial and agree that claims may be brought only in your individual capacity and not as a plaintiff in any class action."
+        },
+        {
+          "id": "t051",
+          "party": "Customer",
+          "gold": [
+            "assignment_free"
+          ],
+          "pred": [],
+          "text": "Provider may assign or transfer this Agreement, in whole or in part, without Customer's consent."
+        },
+        {
+          "id": "t052",
+          "party": "Customer",
+          "gold": [],
+          "pred": [
+            "assignment_free"
+          ],
+          "text": "Neither party may assign this Agreement without the prior written consent of the other party, except to a successor in a merger."
+        },
+        {
+          "id": "t054",
+          "party": "Customer",
+          "gold": [],
+          "pred": [
+            "termination_convenience"
+          ],
+          "text": "The Customer may cancel the subscription at any time and will receive a pro-rata refund of prepaid Fees."
+        },
+        {
+          "id": "t064",
+          "party": "Landlord",
+          "gold": [],
+          "pred": [
+            "penalty"
+          ],
+          "text": "The Tenant shall pay a late fee of 5% of the overdue rent."
+        },
+        {
+          "id": "t069",
+          "party": "Contractor",
+          "gold": [],
+          "pred": [
+            "termination_convenience"
+          ],
+          "text": "Contractor may terminate this Agreement at any time without cause by giving seven days' notice."
+        }
+      ]
+    },
+    "no-excludes": {
+      "items": 90,
+      "micro": {
+        "precision": 0.982,
+        "recall": 0.948,
+        "f1": 0.965,
+        "tp": 55,
+        "fp": 1,
+        "fn": 3
+      },
+      "macro_f1": 0.957,
+      "exact_match": 0.956,
+      "clean_clauses": 34,
+      "false_alarm_rate": 0.0,
+      "per_label": {
+        "unilateral_change": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 6,
+          "fp": 0,
+          "fn": 0
+        },
+        "termination_convenience": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "auto_renewal": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "lock_in": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "non_refundable": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "penalty": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "slow_payment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "liability_cap": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "unlimited_liability": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "indemnity": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "ip_assignment": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "non_compete": {
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        },
+        "data_use": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "dispute_forum": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "rights_waiver": {
+          "precision": 0.667,
+          "recall": 0.667,
+          "f1": 0.667,
+          "tp": 2,
+          "fp": 1,
+          "fn": 1
+        },
+        "warranty_disclaimer": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        },
+        "assignment_free": {
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "tp": 2,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "errors": [
+        {
+          "id": "t047",
+          "party": "you",
+          "gold": [
+            "rights_waiver"
+          ],
+          "pred": [],
+          "text": "You waive any right to a jury trial and agree that claims may be brought only in your individual capacity and not as a plaintiff in any class action."
+        },
+        {
+          "id": "t051",
+          "party": "Customer",
+          "gold": [
+            "assignment_free"
+          ],
+          "pred": [],
+          "text": "Provider may assign or transfer this Agreement, in whole or in part, without Customer's consent."
+        },
+        {
+          "id": "t053",
+          "party": "Distributor",
+          "gold": [
+            "non_compete"
+          ],
+          "pred": [],
+          "text": "Distributor shall purchase the Products exclusively from Supplier and shall not sell any competing products during the term."
+        },
+        {
+          "id": "t087",
+          "party": "Contractor",
+          "gold": [
+            "ip_assignment"
+          ],
+          "pred": [
+            "ip_assignment",
+            "rights_waiver"
+          ],
+          "text": "Contractor waives all moral rights and assigns to Client all intellectual property in anything Contractor creates during the engagement, before any payment is made."
+        }
+      ]
+    }
+  }
+}

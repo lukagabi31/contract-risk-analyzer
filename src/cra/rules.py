@@ -79,16 +79,20 @@ def _unilateral(sentence: str, clause: str) -> tuple[str | None, dict]:
 
 
 def _termination(sentence: str, clause: str) -> tuple[str | None, dict]:
-    if re.search(r"\bif\b[^.;]{0,80}\b(?:breach|fails?\b|default|insolven|bankrupt|non-?payment|does not pay)", sentence, I) and not re.search(
-        r"for any reason|for convenience|without (?:cause|reason)|no reason", sentence, I
-    ):
+    if re.search(
+        r"\bif\b[^.;]{0,80}\b(?:breach|fails?\b|default|insolven|bankrupt|non-?payment|does not pay)", sentence, I
+    ) and not re.search(r"for any reason|for convenience|without (?:cause|reason)|no reason", sentence, I):
         return None, {}
     params: dict = {}
     notice = extract.notice_days(sentence)
     if notice:
         params["notice_days"] = notice
-    pays = re.search(r"\bpay\w*\b[^.;]{0,60}\b(?:work|services)\b[^.;]{0,40}\b(?:performed|completed|done|rendered)", sentence, I)
-    if notice is None and re.search(r"at any time|without notice|immediately|whenever|discretion|no reason", sentence, I):
+    pays = re.search(
+        r"\bpay\w*\b[^.;]{0,60}\b(?:work|services)\b[^.;]{0,40}\b(?:performed|completed|done|rendered)", sentence, I
+    )
+    if notice is None and re.search(
+        r"at any time|without notice|immediately|whenever|discretion|no reason", sentence, I
+    ):
         return ("medium" if pays else "high"), params
     if notice is not None and notice >= 30:
         return "low", params
@@ -153,7 +157,11 @@ def _penalty(sentence: str, clause: str) -> tuple[str | None, dict]:
 
 
 def _slow_payment(sentence: str, clause: str) -> tuple[str | None, dict]:
-    if re.search(r"satisf|sole discretion|absolute discretion|been paid by|received payment from|paid by its|pay-when-paid", sentence, I):
+    if re.search(
+        r"satisf|sole discretion|absolute discretion|been paid by|received payment from|paid by its|pay-when-paid",
+        sentence,
+        I,
+    ):
         return "high", {"conditional": True}
     m = re.search(r"\bwithin\s+(.{0,40})", sentence, I)
     days = extract.longest_days(m.group(0)) if m else None
@@ -171,13 +179,21 @@ def _liability_cap(sentence: str, clause: str) -> tuple[str | None, dict]:
     amounts = extract.money(sentence)
     if amounts:
         params["amount"] = f"{amounts[0][0]} {amounts[0][1]:,.0f}"
-    months = re.search(r"\b(?:in the|during the|for the)?\s*(?:last|preceding|prior|previous)?\s*" + extract._NUM + r"(?:\s*\(\d+\))?\s+months?\b", sentence, I)
+    months = re.search(
+        r"\b(?:in the|during the|for the)?\s*(?:last|preceding|prior|previous)?\s*"
+        + extract._NUM
+        + r"(?:\s*\(\d+\))?\s+months?\b",
+        sentence,
+        I,
+    )
     small_window = bool(months) and extract._num(months.group(1)) <= 3
     if not months and re.search(r"\b(?:last|preceding|previous) month\b", sentence, I):
         small_window = True
     if small_window:
         params["window"] = "short"
-    only_indirect = re.search(r"\b(?:indirect|consequential|incidental|special|punitive)\b", sentence, I) and not re.search(
+    only_indirect = re.search(
+        r"\b(?:indirect|consequential|incidental|special|punitive)\b", sentence, I
+    ) and not re.search(
         r"\bany (?:loss|damage|damages)\b|whatsoever|howsoever|negligence|\bdirect\b(?! or)|\ball\b", sentence, I
     )
     if only_indirect:
@@ -185,7 +201,11 @@ def _liability_cap(sentence: str, clause: str) -> tuple[str | None, dict]:
     if (
         small_window
         or (amounts and amounts[0][1] < 1000)
-        or re.search(r"whatsoever|howsoever|however caused|negligence|any damages|any loss|all liability|no liability", sentence, I)
+        or re.search(
+            r"whatsoever|howsoever|however caused|negligence|any damages|any loss|all liability|no liability",
+            sentence,
+            I,
+        )
     ):
         return "high", params
     return "medium", params
@@ -196,7 +216,11 @@ def _unlimited(sentence: str, clause: str) -> tuple[str | None, dict]:
 
 
 def _indemnity(sentence: str, clause: str) -> tuple[str | None, dict]:
-    if re.search(r"any and all|\ball (?:claims|losses)|howsoever|however arising|regardless of (?:cause|fault)|any losses|any claims?\b|\buse of\b", sentence, I):
+    if re.search(
+        r"any and all|\ball (?:claims|losses)|howsoever|however arising|regardless of (?:cause|fault)|any losses|any claims?\b|\buse of\b",
+        sentence,
+        I,
+    ):
         return "high", {}
     return "medium", {}
 
@@ -206,7 +230,9 @@ _IP_BROAD = rx(
     r"prior to (?:the|this|employment)|pre-?existing|unrelated|all (?:inventions|work product|intellectual property)|"
     r"\banything\b|any inventions|ideas|before any payment|including works created before|all intellectual property"
 )
-_IP_NARROW = rx(r"upon (?:receipt of )?(?:full |final )?payment|upon payment in full|payment in full|in the course of|specifically created")
+_IP_NARROW = rx(
+    r"upon (?:receipt of )?(?:full |final )?payment|upon payment in full|payment in full|in the course of|specifically created"
+)
 
 
 def _ip(sentence: str, clause: str) -> tuple[str | None, dict]:
@@ -219,7 +245,9 @@ def _ip(sentence: str, clause: str) -> tuple[str | None, dict]:
 
 def _non_compete(sentence: str, clause: str) -> tuple[str | None, dict]:
     params: dict = {}
-    after = re.search(r"after (?:the )?(?:termination|end|expiry)|thereafter|following (?:the )?(?:termination|end)", sentence, I)
+    after = re.search(
+        r"after (?:the )?(?:termination|end|expiry)|thereafter|following (?:the )?(?:termination|end)", sentence, I
+    )
     longest = extract.longest_days(sentence)
     if longest and after:
         params["period_days"] = longest
@@ -232,7 +260,11 @@ def _non_compete(sentence: str, clause: str) -> tuple[str | None, dict]:
 
 
 def _data(sentence: str, clause: str) -> tuple[str | None, dict]:
-    if re.search(r"sell|rent|train|machine learning|artificial intelligence|\bAI\b|perpetual|irrevocable|any purpose|any other", sentence, I):
+    if re.search(
+        r"sell|rent|train|machine learning|artificial intelligence|\bAI\b|perpetual|irrevocable|any purpose|any other",
+        sentence,
+        I,
+    ):
         return "high", {}
     return "medium", {}
 
@@ -284,9 +316,16 @@ RULES: tuple[Rule, ...] = (
                 + _CHANGEABLE
                 + r"\b"
             ),
-            T(r"\b(?P<a>modify|amend|change)\w*\s+(?:its|their|our|the)\s+(?:\w+\s+){0,2}?" + _CHANGEABLE + r"\b[^.;]{0,30}\bunilateral"),
+            T(
+                r"\b(?P<a>modify|amend|change)\w*\s+(?:its|their|our|the)\s+(?:\w+\s+){0,2}?"
+                + _CHANGEABLE
+                + r"\b[^.;]{0,30}\bunilateral"
+            ),
             T(r"\bcontinued use\b[^.;]{0,60}\b(?:constitutes|signifies|means|indicates)\b[^.;]{0,20}\baccept", "none"),
-            T(r"\b(?:amended|revised|updated|new) (?:terms|prices|fees|agreement)\b[^.;]{0,40}\btake effect (?:when|upon|on) (?:published|posting)", "none"),
+            T(
+                r"\b(?:amended|revised|updated|new) (?:terms|prices|fees|agreement)\b[^.;]{0,40}\btake effect (?:when|upon|on) (?:published|posting)",
+                "none",
+            ),
         ),
         excludes=rx(
             r"\bmutual\b|both parties|written agreement of both|signed by (?:\w+ )*both|agreed in writing by both|only be changed with|"
@@ -320,10 +359,14 @@ RULES: tuple[Rule, ...] = (
             T(r"\b(?:automatic(?:ally)?|auto-?)\s*(?:\w+\s+){0,3}?(?:renew|extend|continue)\w*"),
             T(r"\b(?:renew|extend)\w*\b[^.;]{0,50}\bautomatic(?:ally)?\b"),
             T(r"\bauto-?renew\w*"),
-            T(r"\b(?:renew|extend)\w*\s+for\s+(?:an?\s+)?(?:additional|successive|further)\s+(?:\w+\s+){0,3}?(?:terms?|periods?|years?)\b[^.;]{0,80}\bunless\b"),
+            T(
+                r"\b(?:renew|extend)\w*\s+for\s+(?:an?\s+)?(?:additional|successive|further)\s+(?:\w+\s+){0,3}?(?:terms?|periods?|years?)\b[^.;]{0,80}\bunless\b"
+            ),
             T(r"\b(?:is|shall be|will be) (?:extended|renewed) (?:automatically|tacitly)"),
         ),
-        excludes=rx(r"does not renew|shall not renew|will not (?:automatically )?renew|only if both|no automatic|not (?:be )?renewed automatically"),
+        excludes=rx(
+            r"does not renew|shall not renew|will not (?:automatically )?renew|only if both|no automatic|not (?:be )?renewed automatically"
+        ),
         assess=_renewal,
     ),
     Rule(
@@ -335,9 +378,15 @@ RULES: tuple[Rule, ...] = (
             T(r"\bearly (?:termination|cancellation|exit|repayment) (?:fee|charge|penalty)"),
             T(r"\bnon-?cancell?able\b"),
             T(r"\bmay not (?:terminate|cancel|end)\b[^.;]{0,60}\b(?:during|before|prior to)\b"),
-            T(r"\b(?:remainder|remaining|rest|balance) of the (?:initial |then-current |lease |contract )?(?:term|lease|contract|period)\b"),
-            T(r"\b(?P<a>repay|reimburse|refund)\w*\b[^.;]{0,90}\b(?:if|should|when)\b[^.;]{0,50}\b(?:resign|leave|leaves|terminat|quit)"),
-            T(r"\b(?:if|should)\b[^.;]{0,50}\b(?:resign|leaves?|terminat\w*|quits?)\b[^.;]{0,40}\bwithin\b[^.;]{0,60}\b(?P<a>repay|reimburse)"),
+            T(
+                r"\b(?:remainder|remaining|rest|balance) of the (?:initial |then-current |lease |contract )?(?:term|lease|contract|period)\b"
+            ),
+            T(
+                r"\b(?P<a>repay|reimburse|refund)\w*\b[^.;]{0,90}\b(?:if|should|when)\b[^.;]{0,50}\b(?:resign|leave|leaves|terminat|quit)"
+            ),
+            T(
+                r"\b(?:if|should)\b[^.;]{0,50}\b(?:resign|leaves?|terminat\w*|quits?)\b[^.;]{0,40}\bwithin\b[^.;]{0,60}\b(?P<a>repay|reimburse)"
+            ),
             T(r"\bminimum (?:\w+ )?(?:period|term) of\b"),
             T(r"\b(?P<a>forfeits?)\b[^.;]{0,60}\b(?:if|should)\b[^.;]{0,40}\b(?:leave|leaves|terminat|before the end)"),
         ),
@@ -401,7 +450,9 @@ RULES: tuple[Rule, ...] = (
         (
             T(r"\b(?:shall|will|is|are)\s+not\s+(?:be\s+)?(?:held\s+)?(?P<a>liable|responsible)\b"),
             T(r"\bin no event\b[^.;]{0,80}\b(?P<a>liable|liability)\b"),
-            T(r"\b(?P<a>liability)\b[^.;]{0,120}\b(?:shall not exceed|will not exceed|is limited to|shall be limited to|be limited to|limited to|is capped|not to exceed)\b"),
+            T(
+                r"\b(?P<a>liability)\b[^.;]{0,120}\b(?:shall not exceed|will not exceed|is limited to|shall be limited to|be limited to|limited to|is capped|not to exceed)\b"
+            ),
             T(r"\b(?:accepts?|assumes?|bears?|has)\s+no\s+(?P<a>liability|responsibility)\b"),
             T(r"\b(?P<a>excludes?) (?:all |any )?liability\b"),
         ),
@@ -421,7 +472,9 @@ RULES: tuple[Rule, ...] = (
                 r"\b(?:shall|will|is|are)\s+(?:be\s+)?(?:fully |solely |jointly and severally )?(?P<a>liable)\s+for\s+(?:all|any and all|any)\b"
                 r"(?=[^.;]{0,140}\b(?:indirect|consequential|of any kind|whatsoever|however caused|howsoever|of whatever nature|direct or indirect|loss of profit|all damage))"
             ),
-            T(r"(?<!including )(?<!including, )\bwithout (?:any )?limitation\b(?=\s*(?:[.;]|$|of (?:amount|liability)))"),
+            T(
+                r"(?<!including )(?<!including, )\bwithout (?:any )?limitation\b(?=\s*(?:[.;]|$|of (?:amount|liability)))"
+            ),
         ),
         assess=_unlimited,
     ),
@@ -443,10 +496,17 @@ RULES: tuple[Rule, ...] = (
         "თქვენ გადასცემთ ინტელექტუალურ საკუთრებას, ანაზღაურებულ სამუშაოზე მეტს",
         "you",
         (
-            T(r"\b(?P<a>assigns?|transfers?)\b[^.;]{0,120}\b(?:intellectual property|inventions?|copyright|work product|works|ideas|rights)\b"),
-            T(r"\b(?P<a>belong to|vest in|become the (?:sole |exclusive )?property of|owned exclusively by)\b", "recipient"),
+            T(
+                r"\b(?P<a>assigns?|transfers?)\b[^.;]{0,120}\b(?:intellectual property|inventions?|copyright|work product|works|ideas|rights)\b"
+            ),
+            T(
+                r"\b(?P<a>belong to|vest in|become the (?:sole |exclusive )?property of|owned exclusively by)\b",
+                "recipient",
+            ),
         ),
-        excludes=rx(r"retains? (?:all )?ownership|shall remain the property of (?:the )?(?:contractor|employee|consultant|developer)"),
+        excludes=rx(
+            r"retains? (?:all )?ownership|shall remain the property of (?:the )?(?:contractor|employee|consultant|developer)"
+        ),
         requires=rx(r"intellectual property|invention|copyright|work product|\bworks?\b|ideas|deliverables|anything"),
         assess=_ip,
     ),
@@ -461,7 +521,9 @@ RULES: tuple[Rule, ...] = (
             T(r"\b(?:shall|will|must) (?:work|act|provide services) exclusively for\b"),
             T(r"\bnot (?:to )?accept (?:any )?(?:engagements|work|employment) from any other\b"),
             T(r"\b(?:purchase|buy|source)\w* (?:\w+\s+){0,3}?exclusively from\b"),
-            T(r"\bshall not\b[^.;]{0,60}\b(?:engage in|be employed by|work for)\b[^.;]{0,80}\b(?:compet\w*|similar business|same industry)"),
+            T(
+                r"\bshall not\b[^.;]{0,60}\b(?:engage in|be employed by|work for)\b[^.;]{0,80}\b(?:compet\w*|similar business|same industry)"
+            ),
         ),
         excludes=rx(r"\bfree to\b"),
         assess=_non_compete,
@@ -482,7 +544,9 @@ RULES: tuple[Rule, ...] = (
             r"for (?:any|their own|its own|our own|any other) (?:\w+ )*?purposes?|marketing|advertis|third part|partners|\btrain|improve (?:our|its) (?:\w+ )*?models|"
             r"machine learning|artificial intelligence|\bAI\b|perpetual|irrevocable|commerciali|\bsell\b|\brent\b|any other business purpose"
         ),
-        excludes=rx(r"anonymi[sz]ed|aggregated|\bonly (?:on|for|to|as)\b|solely (?:to|for)|(?:will|shall|does|do) not (?:\w+ )?(?:use|share|sell|disclose)|other than (?:providing|to provide)"),
+        excludes=rx(
+            r"anonymi[sz]ed|aggregated|\bonly (?:on|for|to|as)\b|solely (?:to|for)|(?:will|shall|does|do) not (?:\w+ )?(?:use|share|sell|disclose)|other than (?:providing|to provide)"
+        ),
         assess=_data,
     ),
     Rule(
@@ -495,7 +559,9 @@ RULES: tuple[Rule, ...] = (
             T(r"\b(?:jurisdiction|courts?|venue)\b[^.;]{0,60}\bexclusive(?:ly)?\b"),
             T(r"\b(?:binding|mandatory|final(?:ly)?)\b[^.;]{0,50}\barbitration\b"),
             T(r"\barbitration\b[^.;]{0,60}\b(?:binding|final(?:ly)?)\b"),
-            T(r"\bresolved (?:exclusively |finally |only )?(?:through|by|in) (?:binding |confidential )?(?:individual )?arbitration"),
+            T(
+                r"\bresolved (?:exclusively |finally |only )?(?:through|by|in) (?:binding |confidential )?(?:individual )?arbitration"
+            ),
         ),
         excludes=rx(r"non-exclusive"),
         assess=_forum,
@@ -506,13 +572,20 @@ RULES: tuple[Rule, ...] = (
         "თქვენ უარს ამბობთ კანონიერ უფლებებზე",
         "you",
         (
-            T(r"\b(?P<a>waives?|waiving|waiver of)\b[^.;]{0,70}\b(?:right|rights|claims?|jury|class|set-?off|compensation|remedies|defen[cs]es)\b"),
+            T(
+                r"\b(?P<a>waives?|waiving|waiver of)\b[^.;]{0,70}\b(?:right|rights|claims?|jury|class|set-?off|compensation|remedies|defen[cs]es)\b"
+            ),
             T(r"\bclass action waiver\b"),
             T(r"\bnot as a (?:plaintiff|class member)\b|\bonly in (?:your|its|their) individual capacity\b"),
-            T(r"\b(?:claims?|actions?|proceedings?)\b[^.;]{0,60}\b(?:must|may|shall) be (?:brought|commenced|filed)\b[^.;]{0,30}\bwithin\b", "none"),
+            T(
+                r"\b(?:claims?|actions?|proceedings?)\b[^.;]{0,60}\b(?:must|may|shall) be (?:brought|commenced|filed)\b[^.;]{0,30}\bwithin\b",
+                "none",
+            ),
             T(r"\bno (?:claim|action) may be (?:brought|commenced)\b[^.;]{0,20}\bmore than\b", "none"),
         ),
-        excludes=rx(r"moral rights|no waiver|shall not (?:be deemed|constitute) a waiver|failure to (?:enforce|exercise)"),
+        excludes=rx(
+            r"moral rights|no waiver|shall not (?:be deemed|constitute) a waiver|failure to (?:enforce|exercise)"
+        ),
         assess=_waiver,
         mutual_counts=True,
     ),
@@ -537,9 +610,7 @@ RULES: tuple[Rule, ...] = (
         "The other side can hand the contract to someone else",
         "მეორე მხარეს შეუძლია ხელშეკრულების სხვისთვის გადაცემა",
         "them",
-        (
-            T(r"\bmay\s+(?:freely\s+)?(?:\w+\s+){0,4}?(?P<a>assign|transfer)\b"),
-        ),
+        (T(r"\bmay\s+(?:freely\s+)?(?:\w+\s+){0,4}?(?P<a>assign|transfer)\b"),),
         requires=rx(
             r"without (?:the )?(?:[\w']+ )?(?:prior )?(?:written )?(?:consent|notice|approval)|to any (?:third party|affiliate|successor|person|entity)|"
             r"to another|to the (?:buyer|purchaser|new owner)|any third party"

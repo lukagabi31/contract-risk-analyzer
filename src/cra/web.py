@@ -91,7 +91,7 @@ class Handler(BaseHTTPRequestHandler):
         if not data:
             self._form(HTTPStatus.BAD_REQUEST, "Choose a contract file first.")
             return
-        party = (fields.get("party", (None, b""))[1].decode("utf-8", "replace").strip() or None)
+        party = fields.get("party", (None, b""))[1].decode("utf-8", "replace").strip() or None
         lang = fields.get("lang", (None, b"en"))[1].decode() if "lang" in fields else "en"
         lang = lang if lang in {"en", "ka"} else "en"
         try:

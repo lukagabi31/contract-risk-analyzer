@@ -1,5 +1,5 @@
 {
-  "title": "RESIDENTIAL LEASE AGREEMENT",
+  "title": "Residential Lease Agreement",
   "source": "residential-lease.pdf",
   "pages": 1,
   "clauses": 16,
@@ -16,7 +16,7 @@
       "risk": "unilateral_change",
       "severity": "high",
       "clause_id": "c6",
-      "clause_label": "2.3 Rent And Deposit",
+      "clause_label": "2.3 Rent and Deposit",
       "evidence": "The Landlord may increase the rent at any time during the lease term by notifying the Tenant in writing.",
       "page": 1,
       "actor": "Landlord",
@@ -37,7 +37,7 @@
       "params": {
         "notice_days": 90.0
       },
-      "explanation": "ხელშეკრულება თავისით გრძელდება, თუ ვადის ბოლომდე მინიმუმ 3 თვეით ადრე არ გააუქმებთ. ვადის გაცდენის შემთხვევაში კიდევ ერთი პერიოდით ხართ ვალდებული.",
+      "explanation": "ხელშეკრულება თავისით გრძელდება, თუ ვადის ბოლომდე მინიმუმ 3 თვით ადრე არ გააუქმებთ. ვადის გაცდენის შემთხვევაში კიდევ ერთი პერიოდით ხართ ვალდებული.",
       "ask": "გაუქმების ბოლო ვადა ახლავე ჩაწერეთ კალენდარში. მოითხოვეთ მოკლე შეტყობინების ვადა (30 დღე ან ნაკლები) და შეხსენება ყოველ გაგრძელებამდე.",
       "source": "rules",
       "title": "ავტომატური გაგრძელება"
@@ -60,7 +60,7 @@
       "risk": "non_refundable",
       "severity": "high",
       "clause_id": "c7",
-      "clause_label": "2.4 Rent And Deposit",
+      "clause_label": "2.4 Rent and Deposit",
       "evidence": "The security deposit is non-refundable and shall be retained by the Landlord upon expiry of the lease.",
       "page": 1,
       "actor": "Tenant",
@@ -74,7 +74,7 @@
       "risk": "penalty",
       "severity": "high",
       "clause_id": "c5",
-      "clause_label": "2.2 Rent And Deposit",
+      "clause_label": "2.2 Rent and Deposit",
       "evidence": "Rent paid after the fifth day of the month shall bear a late charge of 1% of the monthly rent for each day of delay.",
       "page": 1,
       "actor": "Tenant",
@@ -128,7 +128,7 @@
       "params": {
         "notice_days": 14.0
       },
-      "explanation": "გამქირავებელს შეუძლია ხელშეკრულება ყოველგვარი მიზეზის გარეშე შეწყვიტოს მხოლოდ 14 დღე-იანი შეტყობინებით. შეიძლება მოულოდნელად დაკარგოთ მომსახურება, საცხოვრებელი ან შემოსავალი.",
+      "explanation": "გამქირავებელს შეუძლია ხელშეკრულება ყოველგვარი მიზეზის გარეშე შეწყვიტოს მხოლოდ 14-დღიანი შეტყობინებით. შეიძლება მოულოდნელად დაკარგოთ მომსახურება, საცხოვრებელი ან შემოსავალი.",
       "ask": "მოითხოვეთ იგივე უფლება ორივე მხარისთვის, მინიმუმ 30 დღიანი შეტყობინება და შესრულებული სამუშაოს ანაზღაურება ან წინასწარ გადახდილის დაბრუნება.",
       "source": "rules",
       "title": "მეორე მხარეს შეუძლია ხელშეკრულების მიზეზის გარეშე შეწყვეტა"

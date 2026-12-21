@@ -1,4 +1,4 @@
-# Contract risk report: SOFTWARE SUBSCRIPTION AGREEMENT
+# Contract risk report: Software Subscription Agreement
 
 > Automated review, not legal advice. It finds common risky wording in English-language contracts and can miss or misread clauses. Ask a qualified lawyer before you sign anything important.
 
@@ -14,7 +14,7 @@
 
 ### 1. The other side can change the deal on its own
 
-`high` · clause 2.4 Subscription And Fees, page 1
+`high` · clause 2.4 Subscription and Fees, page 1
 
 > The Provider reserves the right to increase the Fees at any time by posting a new price list on its website.
 
@@ -24,7 +24,7 @@
 
 ### 2. The other side can change the deal on its own
 
-`high` · clause 4.1 Changes And Termination, page 1
+`high` · clause 4.1 Changes and Termination, page 1
 
 > The Provider may modify these terms from time to time at its sole discretion.
 
@@ -34,7 +34,7 @@
 
 ### 3. The other side can end the contract without a reason
 
-`high` · clause 4.2 Changes And Termination, page 1
+`high` · clause 4.2 Changes and Termination, page 1
 
 > The Provider may suspend or terminate the Services at any time, for any reason, without liability to the Customer.
 
@@ -44,7 +44,7 @@
 
 ### 4. Automatic renewal
 
-`high` · clause 3.2 Term And Renewal, page 1
+`high` · clause 3.2 Term and Renewal, page 1
 
 > This Agreement shall automatically renew for successive twelve (12) month periods unless the Customer gives written notice of non-renewal at least ninety (90) days before the end of the then-current term.
 
@@ -54,7 +54,7 @@
 
 ### 5. Hard or costly to leave early
 
-`high` · clause 2.2 Subscription And Fees, page 1
+`high` · clause 2.2 Subscription and Fees, page 1
 
 > All Fees are non-cancellable and non-refundable.
 
@@ -64,7 +64,7 @@
 
 ### 6. Hard or costly to leave early
 
-`high` · clause 3.3 Term And Renewal, page 1
+`high` · clause 3.3 Term and Renewal, page 1
 
 > If the Customer terminates this Agreement before the end of the Initial Term, all Fees for the remainder of the Initial Term shall become immediately due and payable.
 
@@ -74,7 +74,7 @@
 
 ### 7. Penalties, late fees or liquidated damages
 
-`high` · clause 2.3 Subscription And Fees, page 1
+`high` · clause 2.3 Subscription and Fees, page 1
 
 > Overdue amounts shall bear interest at 3% per month until paid in full.
 
@@ -84,7 +84,7 @@
 
 ### 8. The other side limits or excludes its own liability
 
-`high` · clause 6.2 Warranties And Liability, page 1
+`high` · clause 6.2 Warranties and Liability, page 1
 
 > In no event shall the Provider's aggregate liability exceed the Fees paid by the Customer in the one (1) month preceding the claim.
 
@@ -94,7 +94,7 @@
 
 ### 9. You must cover the other side's losses (indemnity)
 
-`high` · clause 6.3 Warranties And Liability, page 1
+`high` · clause 6.3 Warranties and Liability, page 1
 
 > The Customer shall indemnify, defend and hold harmless the Provider from and against any and all claims, losses and expenses arising out of the Customer's use of the Services.
 
@@ -126,7 +126,7 @@
 
 ### 12. Money you pay is not refunded
 
-`medium` · clause 2.2 Subscription And Fees, page 1
+`medium` · clause 2.2 Subscription and Fees, page 1
 
 > All Fees are non-cancellable and non-refundable.
 
@@ -146,7 +146,7 @@
 
 ### 14. No promise that the product or service works
 
-`medium` · clause 6.1 Warranties And Liability, page 1
+`medium` · clause 6.1 Warranties and Liability, page 1
 
 > The Services are provided "as is" and "as available", and the Provider disclaims all warranties, express or implied.
 

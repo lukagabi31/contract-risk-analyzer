@@ -87,8 +87,12 @@ def _en(f: Finding, them: str) -> tuple[str, str]:
             "Ask for the same right for both sides, at least 30 days' notice, and payment for work done or a refund of prepaid amounts.",
         )
     if k == "auto_renewal":
-        term = f" for another {human_days(p['term_days'])}" if p.get("term_days") else ""
-        notice = f" unless you cancel at least {human_days(p['notice_days'])} before the end" if p.get("notice_days") else " unless you cancel in time"
+        term = f" for another {human_days(p['term_days']).removeprefix('1 ')}" if p.get("term_days") else ""
+        notice = (
+            f" unless you cancel at least {human_days(p['notice_days'])} before the end"
+            if p.get("notice_days")
+            else " unless you cancel in time"
+        )
         return (
             f"The contract renews by itself{term}{notice}. If you miss that deadline, you are bound for another period.",
             "Put the cancellation deadline in your calendar now. Ask for a short notice period (30 days or less) and a reminder before each renewal.",
@@ -176,7 +180,10 @@ def _en(f: Finding, them: str) -> tuple[str, str]:
             text = f"You give up the right to claim after only {human_days(p['days'])}, much shorter than the normal legal time limit."
         else:
             text = "You give up rights you would otherwise have, such as joining a class action, a jury trial or claims you may not know about yet."
-        return text, "Ask to remove the waiver. Many waivers like this cannot be enforced against consumers or employees, so check local law."
+        return (
+            text,
+            "Ask to remove the waiver. Many waivers like this cannot be enforced against consumers or employees, so check local law.",
+        )
     if k == "warranty_disclaimer":
         return (
             f"{Them} promises nothing about whether the product or service works or fits your purpose.",
@@ -196,20 +203,28 @@ def _ka(f: Finding, them: str, them_dat: str) -> tuple[str, str]:
     if k == "unilateral_change":
         when = " ნებისმიერ დროს" if f.severity == "high" else ""
         if p.get("notice_days"):
-            when = f" {human_days_ka(p['notice_days'])}-იანი შეტყობინებით"
+            when = f" {human_days_ka(p['notice_days'], 'adj')} შეტყობინებით"
         return (
             f"{them_dat} შეუძლია პირობები, ფასები ან მომსახურება ცალმხრივად შეცვალოს{when}. თქვენ შეიძლება ისეთი პირობები დაგევალოთ, რაზეც არ დათანხმებულხართ.",
             "მოითხოვეთ, რომ ცვლილებას თქვენი წერილობითი თანხმობა სჭირდებოდეს, ან მინიმუმ 30 დღით ადრე შეტყობინება და უფასოდ გასვლის უფლება.",
         )
     if k == "termination_convenience":
-        notice = f" მხოლოდ {human_days_ka(p['notice_days'])}-იანი შეტყობინებით" if p.get("notice_days") else " გაფრთხილების გარეშე"
+        notice = (
+            f" მხოლოდ {human_days_ka(p['notice_days'], 'adj')} შეტყობინებით"
+            if p.get("notice_days")
+            else " გაფრთხილების გარეშე"
+        )
         return (
             f"{them_dat} შეუძლია ხელშეკრულება ყოველგვარი მიზეზის გარეშე შეწყვიტოს{notice}. შეიძლება მოულოდნელად დაკარგოთ მომსახურება, საცხოვრებელი ან შემოსავალი.",
             "მოითხოვეთ იგივე უფლება ორივე მხარისთვის, მინიმუმ 30 დღიანი შეტყობინება და შესრულებული სამუშაოს ანაზღაურება ან წინასწარ გადახდილის დაბრუნება.",
         )
     if k == "auto_renewal":
-        term = f" კიდევ {human_days_ka(p['term_days'])}ით" if p.get("term_days") else ""
-        notice = f", თუ ვადის ბოლომდე მინიმუმ {human_days_ka(p['notice_days'])}ით ადრე არ გააუქმებთ" if p.get("notice_days") else ", თუ დროულად არ გააუქმებთ"
+        term = f" კიდევ {human_days_ka(p['term_days'], 'ins')}" if p.get("term_days") else ""
+        notice = (
+            f", თუ ვადის ბოლომდე მინიმუმ {human_days_ka(p['notice_days'], 'ins')} ადრე არ გააუქმებთ"
+            if p.get("notice_days")
+            else ", თუ დროულად არ გააუქმებთ"
+        )
         return (
             f"ხელშეკრულება თავისით გრძელდება{term}{notice}. ვადის გაცდენის შემთხვევაში კიდევ ერთი პერიოდით ხართ ვალდებული.",
             "გაუქმების ბოლო ვადა ახლავე ჩაწერეთ კალენდარში. მოითხოვეთ მოკლე შეტყობინების ვადა (30 დღე ან ნაკლები) და შეხსენება ყოველ გაგრძელებამდე.",
@@ -298,7 +313,10 @@ def _ka(f: Finding, them: str, them_dat: str) -> tuple[str, str]:
             text = f"სარჩელის შეტანის უფლება მხოლოდ {human_days_ka(p['days'])} გაქვთ, რაც კანონით დადგენილ ვადაზე გაცილებით მოკლეა."
         else:
             text = "თქვენ უარს ამბობთ უფლებებზე, მაგალითად ჯგუფურ სარჩელზე, ნაფიც მსაჯულებზე ან მოთხოვნებზე, რომელთა შესახებაც ჯერ არ იცით."
-        return text, "მოითხოვეთ ამ პუნქტის ამოღება. ბევრი ასეთი უარი მომხმარებლებისა და დასაქმებულების მიმართ ძალას ვერ იძენს, ამიტომ ადგილობრივი კანონი შეამოწმეთ."
+        return (
+            text,
+            "მოითხოვეთ ამ პუნქტის ამოღება. ბევრი ასეთი უარი მომხმარებლებისა და დასაქმებულების მიმართ ძალას ვერ იძენს, ამიტომ ადგილობრივი კანონი შეამოწმეთ.",
+        )
     if k == "warranty_disclaimer":
         return (
             f"{them} არაფერს გპირდებათ იმაზე, იმუშავებს თუ არა პროდუქტი ან მომსახურება და მოერგება თუ არა თქვენს მიზანს.",

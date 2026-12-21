@@ -14,7 +14,23 @@ class IngestError(ValueError):
     pass
 
 
-_COMPOUND = {"non", "pre", "re", "co", "self", "anti", "multi", "sub", "well", "long", "short", "third", "full", "part", "e"}
+_COMPOUND = {
+    "non",
+    "pre",
+    "re",
+    "co",
+    "self",
+    "anti",
+    "multi",
+    "sub",
+    "well",
+    "long",
+    "short",
+    "third",
+    "full",
+    "part",
+    "e",
+}
 
 
 def _join_hyphen(m: re.Match[str]) -> str:

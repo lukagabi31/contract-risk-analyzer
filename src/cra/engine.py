@@ -132,7 +132,9 @@ def analyze_clause(
     return list(risks.values()), [f for k, f in good.items() if k not in risks]
 
 
-_TERMINATE = re.compile(r"\b(?:may|can|is entitled to|has the right to)\s+(?:\w+\s+){0,3}?(?:terminate|cancel|end|close)\b", re.I)
+_TERMINATE = re.compile(
+    r"\b(?:may|can|is entitled to|has the right to)\s+(?:\w+\s+){0,3}?(?:terminate|cancel|end|close)\b", re.I
+)
 
 
 def find_gaps(doc: Document, party: str | None) -> list[Gap]:
@@ -150,7 +152,12 @@ def find_gaps(doc: Document, party: str | None) -> list[Gap]:
         limited = False
         for clause in doc.clauses:
             for s in split_sentences(clause.text):
-                m = re.search(r"\bliab\w*\b[^.;]{0,120}\b(?:shall not exceed|limited to|not to exceed|in no event)|\bin no event\b", s, re.I)
+                m = re.search(
+                    r"\bliab\w*\b[^.;]{0,120}\b(?:shall not exceed|limited to|not to exceed|in no event)"
+                    r"|\bin no event\b",
+                    s,
+                    re.I,
+                )
                 if m and P.side(P.actor(s, doc.parties, m.start()), party, doc.parties) in {"you", "mutual"}:
                     limited = True
         if not limited:

@@ -67,7 +67,8 @@ def cmd_analyze(args) -> int:
 def _print_eval(name: str, res: dict) -> None:
     m = res["micro"]
     print(
-        f"  {name:14} micro P {m['precision']:.3f}  R {m['recall']:.3f}  F1 {m['f1']:.3f}  |  macro F1 {res['macro_f1']:.3f}"
+        f"  {name:14} micro P {m['precision']:.3f}  R {m['recall']:.3f}  F1 {m['f1']:.3f}"
+        f"  |  macro F1 {res['macro_f1']:.3f}"
         f"  |  exact {res['exact_match']:.3f}  |  false alarms on clean clauses {res['false_alarm_rate']:.3f}"
     )
 
@@ -93,7 +94,10 @@ def cmd_eval(args) -> int:
         main = next(iter(report[path].values()))
         if args.per_label:
             for key, v in main["per_label"].items():
-                print(f"    {key:24} P {v['precision']:.2f}  R {v['recall']:.2f}  F1 {v['f1']:.2f}  (tp {v['tp']}, fp {v['fp']}, fn {v['fn']})")
+                print(
+                    f"    {key:24} P {v['precision']:.2f}  R {v['recall']:.2f}  F1 {v['f1']:.2f}"
+                    f"  (tp {v['tp']}, fp {v['fp']}, fn {v['fn']})"
+                )
         if args.errors:
             for e in main["errors"]:
                 print(f"    {e['id']} [{e['party']}] gold {e['gold']} pred {e['pred']}: {e['text'][:110]}")

@@ -77,9 +77,13 @@ def durations(text: str) -> list[tuple[float, str, float]]:
 
 
 _NOTICE_AFTER = re.compile(
-    r"^(?:'s|s'|')?\s*(?:\w+\s+){0,2}?(?:prior\b|written\b|notice|before|in advance|preceding|ahead|advance)", re.I
+    r"^(?:'s|s'|')?\s*(?:(?:prior|written|advance|calendar|business|clear|of|the)\s+){0,3}"
+    r"(?:notice|before|prior\b|in advance|preceding|ahead)",
+    re.I,
 )
-_NOTICE_BEFORE = re.compile(r"(?:at least|no later than|not less than|upon|on|giving|with|by giving|minimum of)\s*$", re.I)
+_NOTICE_BEFORE = re.compile(
+    r"(?:at least|no later than|not less than|upon|on|giving|with|by giving|minimum of)\s*$", re.I
+)
 
 
 def notice_days(text: str) -> float | None:
@@ -87,7 +91,9 @@ def notice_days(text: str) -> float | None:
     for m in DURATION.finditer(text):
         after = text[m.end() : m.end() + 30]
         before = text[max(0, m.start() - 25) : m.start()]
-        if _NOTICE_AFTER.search(after) or (_NOTICE_BEFORE.search(before) and "notice" in text[m.end() : m.end() + 40].lower()):
+        if _NOTICE_AFTER.search(after) or (
+            _NOTICE_BEFORE.search(before) and "notice" in text[m.end() : m.end() + 40].lower()
+        ):
             return _num(m.group(1)) * UNIT_DAYS[m.group(2).lower()]
     return None
 
@@ -144,9 +150,24 @@ def human_days(days: float) -> str:
     return f"{n} day" + ("s" if n != 1 else "")
 
 
-def human_days_ka(days: float) -> str:
+_KA_UNITS = {  # nominative, instrumental, adjective stem
+    "year": ("წელი", "წლით", "წლიანი"),
+    "month": ("თვე", "თვით", "თვიანი"),
+    "day": ("დღე", "დღით", "დღიანი"),
+}
+
+
+def human_days_ka(days: float, form: str = "nom") -> str:
+    """'3 თვე' (nom), '3 თვით' (ins, "by/for 3 months"), '3-თვიანი' (adj, "3-month")."""
     if days >= 365 and days % 365 == 0:
-        return f"{int(days // 365)} წელი"
-    if days >= 28 and days % 30 == 0:
-        return f"{int(days // 30)} თვე"
-    return f"{int(round(days))} დღე"
+        n, unit = int(days // 365), "year"
+    elif days >= 28 and days % 30 == 0:
+        n, unit = int(days // 30), "month"
+    else:
+        n, unit = int(round(days)), "day"
+    nom, ins, adj = _KA_UNITS[unit]
+    if form == "ins":
+        return f"{n} {ins}"
+    if form == "adj":
+        return f"{n}-{adj}"
+    return f"{n} {nom}"

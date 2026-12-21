@@ -58,7 +58,15 @@ def evaluate(items: list[dict], predict: Predictor) -> dict:
             clean_total += 1
             clean_flagged += bool(pred)
         if gold != pred:
-            errors.append({"id": item["id"], "party": item["party"], "gold": sorted(gold), "pred": sorted(pred), "text": item["text"]})
+            errors.append(
+                {
+                    "id": item["id"],
+                    "party": item["party"],
+                    "gold": sorted(gold),
+                    "pred": sorted(pred),
+                    "text": item["text"],
+                }
+            )
     per_label = {r.key: _prf(tp[r.key], fp[r.key], fn[r.key]) for r in RULES if tp[r.key] + fp[r.key] + fn[r.key]}
     micro = _prf(sum(tp.values()), sum(fp.values()), sum(fn.values()))
     support = [k for k in per_label if per_label[k]["tp"] + per_label[k]["fn"]]

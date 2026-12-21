@@ -28,7 +28,7 @@ PROMPT_VERSION = "v1"
 SYSTEM = (
     "You review contract clauses for the person who will sign them. You are told which party that person is. "
     "Report a risk only when the clause is unfavourable to that party. A right that the person's own side gets is "
-    "not a risk, and rights or duties that apply equally to both parties (\"either party\", \"each party\") are "
+    'not a risk, and rights or duties that apply equally to both parties ("either party", "each party") are '
     "not a risk, except automatic renewal, exclusive courts or arbitration, and waivers of rights.\n"
     "Use only these risk keys:\n"
     + "\n".join(f"- {r.key}: {r.title}" for r in RULES)

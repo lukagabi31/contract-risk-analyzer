@@ -69,7 +69,9 @@ NOT_PARTIES = {
 }
 _DEFINED = re.compile(r"\(\s*(?:the\s+|each\s+a\s+|hereinafter\s+)?\"([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)?)\"\s*\)")
 _HEREINAFTER = re.compile(r"hereinafter(?: referred to as)?,? (?:the )?\"?([A-Z][A-Za-z]+)\"?")
-MUTUAL = re.compile(r"\b(?:either|each|neither|both|any)\s+part(?:y|ies)\b|\bthe parties\b|\beach of (?:us|them)\b", re.I)
+MUTUAL = re.compile(
+    r"\b(?:either|each|neither|both|any)\s+part(?:y|ies)\b|\bthe parties\b|\beach of (?:us|them)\b", re.I
+)
 _MODAL = re.compile(
     r"\b(shall|will|may|must|can|agrees?|undertakes?|reserves?|is entitled|are entitled|is not liable|"
     r"has the right|have the right|is responsible|are responsible|warrants?|represents?|acknowledges?|"

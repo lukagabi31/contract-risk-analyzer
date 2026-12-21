@@ -114,8 +114,10 @@ def to_markdown(result: Result, lang: str = "en") -> str:
     ]
     if not result.findings:
         lines += [t["none"], ""]
-    groups = [(t["fix_first"], [f for f in result.findings if f.severity == "high"]),
-              (t["other"], [f for f in result.findings if f.severity != "high"])]
+    groups = [
+        (t["fix_first"], [f for f in result.findings if f.severity == "high"]),
+        (t["other"], [f for f in result.findings if f.severity != "high"]),
+    ]
     n = 0
     for heading, items in groups:
         if not items:
@@ -184,8 +186,10 @@ def to_html(result: Result, lang: str = "en") -> str:
     ]
     if not result.findings:
         parts.append(f"<p>{e(t['none'])}</p>")
-    groups = [(t["fix_first"], [f for f in result.findings if f.severity == "high"]),
-              (t["other"], [f for f in result.findings if f.severity != "high"])]
+    groups = [
+        (t["fix_first"], [f for f in result.findings if f.severity == "high"]),
+        (t["other"], [f for f in result.findings if f.severity != "high"]),
+    ]
     for heading, items in groups:
         if not items:
             continue
@@ -205,7 +209,9 @@ def to_html(result: Result, lang: str = "en") -> str:
         parts.append("</ul>")
     if result.favourable:
         parts.append(f"<h2>{e(t['favourable'])}</h2><p>{e(t['fav_note'])}</p><ul>")
-        parts += [f"<li>{e(_title(f.risk, lang))} ({e(t['clause'])} {e(f.clause_label)})</li>" for f in result.favourable]
+        parts += [
+            f"<li>{e(_title(f.risk, lang))} ({e(t['clause'])} {e(f.clause_label)})</li>" for f in result.favourable
+        ]
         parts.append("</ul>")
     parts.append("</body></html>")
     return "\n".join(parts)

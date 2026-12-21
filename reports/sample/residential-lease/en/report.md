@@ -1,4 +1,4 @@
-# Contract risk report: RESIDENTIAL LEASE AGREEMENT
+# Contract risk report: Residential Lease Agreement
 
 > Automated review, not legal advice. It finds common risky wording in English-language contracts and can miss or misread clauses. Ask a qualified lawyer before you sign anything important.
 
@@ -14,7 +14,7 @@
 
 ### 1. The other side can change the deal on its own
 
-`high` · clause 2.3 Rent And Deposit
+`high` · clause 2.3 Rent and Deposit
 
 > The Landlord may increase the rent at any time during the lease term by notifying the Tenant in writing.
 
@@ -44,7 +44,7 @@
 
 ### 4. Money you pay is not refunded
 
-`high` · clause 2.4 Rent And Deposit
+`high` · clause 2.4 Rent and Deposit
 
 > The security deposit is non-refundable and shall be retained by the Landlord upon expiry of the lease.
 
@@ -54,7 +54,7 @@
 
 ### 5. Penalties, late fees or liquidated damages
 
-`high` · clause 2.2 Rent And Deposit
+`high` · clause 2.2 Rent and Deposit
 
 > Rent paid after the fifth day of the month shall bear a late charge of 1% of the monthly rent for each day of delay.
 

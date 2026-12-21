@@ -17,6 +17,15 @@ _ITEM = re.compile(r"^\(?([a-z]|[ivx]{1,4}|\d{1,2})\)\s")
 _ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
 
 
+_SMALL = {"and", "or", "of", "the", "to", "for", "in", "on", "a", "an", "by", "with"}
+
+
+def smart_title(text: str) -> str:
+    """'LIMITATION OF LIABILITY' -> 'Limitation of Liability'."""
+    words = text.lower().split()
+    return " ".join(w if i and w in _SMALL else w[:1].upper() + w[1:] for i, w in enumerate(words))
+
+
 def _roman(value: str) -> int:
     total, prev = 0, 0
     for ch in reversed(value.lower()):
@@ -60,7 +69,9 @@ def _is_caps_heading(line: str) -> bool:
 
 
 def split_sentences(text: str) -> list[str]:
-    protected = re.sub(r"\b(e\.g|i\.e|etc|No|Inc|Ltd|Co|LLC|U\.S|vs|Art|Sec|para)\.", lambda m: m.group(0)[:-1] + "\x00", text)
+    protected = re.sub(
+        r"\b(e\.g|i\.e|etc|No|Inc|Ltd|Co|LLC|U\.S|vs|Art|Sec|para)\.", lambda m: m.group(0)[:-1] + "\x00", text
+    )
     parts = re.split(r"(?<=[.;:!?])\s+(?=[A-Z(\"'])|\n+", protected)
     return [p.replace("\x00", ".").strip() for p in parts if p and p.strip()]
 
@@ -92,7 +103,13 @@ def segment(pages: list[str], source: str = "") -> Document:
     for line, page in lines:
         if not line:
             continue
-        if not title and not clauses and not current["lines"] and (_is_caps_heading(line) or _is_heading(line)):
+        if (
+            not title
+            and not clauses
+            and not current["lines"]
+            and not (_NUMBERED.match(line) or _WORDED.match(line))
+            and (_is_caps_heading(line) or _is_heading(line))
+        ):
             title = line
             continue
         number: tuple[int, ...] | None = None
@@ -120,7 +137,7 @@ def segment(pages: list[str], source: str = "") -> Document:
                     heading, body = head.strip(), tail
             if heading:
                 if heading.isupper():
-                    heading = heading.title()
+                    heading = smart_title(heading)
                 headings[number] = heading
             else:
                 for k in range(len(number) - 1, 0, -1):
@@ -136,8 +153,10 @@ def segment(pages: list[str], source: str = "") -> Document:
             continue
         if _is_caps_heading(line) and len(line.split()) <= 8:
             close()
-            current = {"number": "", "heading": line.title(), "lines": [], "page": page}
+            current = {"number": "", "heading": smart_title(line), "lines": [], "page": page}
             continue
         current["lines"].append(line)
     close()
+    if title.isupper():
+        title = smart_title(title)
     return Document(title=title or source or "Contract", clauses=clauses, source=source, pages=len(pages))

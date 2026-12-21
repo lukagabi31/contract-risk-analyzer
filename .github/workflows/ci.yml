@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest
+
+  quality:
+    # Accuracy is a regression test. dev and test were used while writing the rules, so they must stay near
+    # perfect; the stress set (unfamiliar drafting styles) must not get worse than its first measured run.
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: cra eval data/gold/dev.jsonl data/gold/test.jsonl --ablation --min-f1 0.95
+      - run: cra eval data/gold/stress.jsonl --min-f1 0.54 --json reports/ci/eval.json
+      - run: cra samples --out reports/ci/sample
+      - run: git diff --exit-code data/contracts/pdf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: contract-reports
+          path: reports/ci

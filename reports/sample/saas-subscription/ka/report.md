@@ -1,4 +1,4 @@
-# ხელშეკრულების რისკების ანგარიში: SOFTWARE SUBSCRIPTION AGREEMENT
+# ხელშეკრულების რისკების ანგარიში: Software Subscription Agreement
 
 > ავტომატური შემოწმება, არა იურიდიული რჩევა. ის ინგლისურენოვან ხელშეკრულებებში ხშირ სარისკო ფორმულირებებს პოულობს და შეიძლება რომელიმე პუნქტი გამოტოვოს ან არასწორად წაიკითხოს. მნიშვნელოვანი ხელშეკრულების ხელმოწერამდე კვალიფიციურ იურისტს მიმართეთ.
 
@@ -14,7 +14,7 @@
 
 ### 1. მეორე მხარეს შეუძლია პირობების ცალმხრივად შეცვლა
 
-`მაღალი` · პუნქტი 2.4 Subscription And Fees, გვერდი 1
+`მაღალი` · პუნქტი 2.4 Subscription and Fees, გვერდი 1
 
 > The Provider reserves the right to increase the Fees at any time by posting a new price list on its website.
 
@@ -24,7 +24,7 @@
 
 ### 2. მეორე მხარეს შეუძლია პირობების ცალმხრივად შეცვლა
 
-`მაღალი` · პუნქტი 4.1 Changes And Termination, გვერდი 1
+`მაღალი` · პუნქტი 4.1 Changes and Termination, გვერდი 1
 
 > The Provider may modify these terms from time to time at its sole discretion.
 
@@ -34,7 +34,7 @@
 
 ### 3. მეორე მხარეს შეუძლია ხელშეკრულების მიზეზის გარეშე შეწყვეტა
 
-`მაღალი` · პუნქტი 4.2 Changes And Termination, გვერდი 1
+`მაღალი` · პუნქტი 4.2 Changes and Termination, გვერდი 1
 
 > The Provider may suspend or terminate the Services at any time, for any reason, without liability to the Customer.
 
@@ -44,17 +44,17 @@
 
 ### 4. ავტომატური გაგრძელება
 
-`მაღალი` · პუნქტი 3.2 Term And Renewal, გვერდი 1
+`მაღალი` · პუნქტი 3.2 Term and Renewal, გვერდი 1
 
 > This Agreement shall automatically renew for successive twelve (12) month periods unless the Customer gives written notice of non-renewal at least ninety (90) days before the end of the then-current term.
 
-**რას ნიშნავს:** ხელშეკრულება თავისით გრძელდება კიდევ 12 თვეით, თუ ვადის ბოლომდე მინიმუმ 3 თვეით ადრე არ გააუქმებთ. ვადის გაცდენის შემთხვევაში კიდევ ერთი პერიოდით ხართ ვალდებული.
+**რას ნიშნავს:** ხელშეკრულება თავისით გრძელდება კიდევ 12 თვით, თუ ვადის ბოლომდე მინიმუმ 3 თვით ადრე არ გააუქმებთ. ვადის გაცდენის შემთხვევაში კიდევ ერთი პერიოდით ხართ ვალდებული.
 
 **რა მოითხოვოთ:** გაუქმების ბოლო ვადა ახლავე ჩაწერეთ კალენდარში. მოითხოვეთ მოკლე შეტყობინების ვადა (30 დღე ან ნაკლები) და შეხსენება ყოველ გაგრძელებამდე.
 
 ### 5. ვადამდე გასვლა რთული ან ძვირია
 
-`მაღალი` · პუნქტი 2.2 Subscription And Fees, გვერდი 1
+`მაღალი` · პუნქტი 2.2 Subscription and Fees, გვერდი 1
 
 > All Fees are non-cancellable and non-refundable.
 
@@ -64,7 +64,7 @@
 
 ### 6. ვადამდე გასვლა რთული ან ძვირია
 
-`მაღალი` · პუნქტი 3.3 Term And Renewal, გვერდი 1
+`მაღალი` · პუნქტი 3.3 Term and Renewal, გვერდი 1
 
 > If the Customer terminates this Agreement before the end of the Initial Term, all Fees for the remainder of the Initial Term shall become immediately due and payable.
 
@@ -74,7 +74,7 @@
 
 ### 7. ჯარიმა, დაგვიანების საფასური ან წინასწარ განსაზღვრული ზიანი
 
-`მაღალი` · პუნქტი 2.3 Subscription And Fees, გვერდი 1
+`მაღალი` · პუნქტი 2.3 Subscription and Fees, გვერდი 1
 
 > Overdue amounts shall bear interest at 3% per month until paid in full.
 
@@ -84,7 +84,7 @@
 
 ### 8. მეორე მხარე საკუთარ პასუხისმგებლობას ზღუდავს ან გამორიცხავს
 
-`მაღალი` · პუნქტი 6.2 Warranties And Liability, გვერდი 1
+`მაღალი` · პუნქტი 6.2 Warranties and Liability, გვერდი 1
 
 > In no event shall the Provider's aggregate liability exceed the Fees paid by the Customer in the one (1) month preceding the claim.
 
@@ -94,7 +94,7 @@
 
 ### 9. თქვენ უნდა აუნაზღაუროთ მეორე მხარეს ზარალი (ინდემნიტეტი)
 
-`მაღალი` · პუნქტი 6.3 Warranties And Liability, გვერდი 1
+`მაღალი` · პუნქტი 6.3 Warranties and Liability, გვერდი 1
 
 > The Customer shall indemnify, defend and hold harmless the Provider from and against any and all claims, losses and expenses arising out of the Customer's use of the Services.
 
@@ -126,7 +126,7 @@
 
 ### 12. გადახდილი თანხა არ ბრუნდება
 
-`საშუალო` · პუნქტი 2.2 Subscription And Fees, გვერდი 1
+`საშუალო` · პუნქტი 2.2 Subscription and Fees, გვერდი 1
 
 > All Fees are non-cancellable and non-refundable.
 
@@ -146,7 +146,7 @@
 
 ### 14. არანაირი გარანტია, რომ პროდუქტი ან მომსახურება იმუშავებს
 
-`საშუალო` · პუნქტი 6.1 Warranties And Liability, გვერდი 1
+`საშუალო` · პუნქტი 6.1 Warranties and Liability, გვერდი 1
 
 > The Services are provided "as is" and "as available", and the Provider disclaims all warranties, express or implied.
 

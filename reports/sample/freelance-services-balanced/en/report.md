@@ -1,4 +1,4 @@
-# Contract risk report: FREELANCE SERVICES AGREEMENT (BALANCED VERSION)
+# Contract risk report: Freelance Services Agreement (balanced Version)
 
 > Automated review, not legal advice. It finds common risky wording in English-language contracts and can miss or misread clauses. Ask a qualified lawyer before you sign anything important.
 
